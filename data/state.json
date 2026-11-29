@@ -5814,7 +5814,7 @@
         "pave the way for success"
       ],
       "definition_en": "To create a situation in which it is now possible for something to happen.",
-      "due": "2026-10-19",
+      "due": "2026-11-30",
       "example": "This scientific discovery will pave the way for new treatments for heart disease.",
       "example_tr": "Bu bilimsel keşif, kalp hastalığı için yeni tedavilerin yolunu açacaktır.",
       "first_seen": "2026-09-20T14:32:11.283311+03:00",
@@ -5822,11 +5822,11 @@
       "ipa": "/peɪv ðə weɪ fɔːr/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-18",
+      "last_shown_at": "2026-11-29",
       "level": "B2",
       "meaning_tr": "zemin hazırlamak, yolunu açmak",
       "pos": "phrase",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "pave the way for"
     },
@@ -5910,7 +5910,7 @@
         "strong incentive"
       ],
       "definition_en": "Something that encourages you to work harder or start a new activity.",
-      "due": "2026-10-19",
+      "due": "2026-11-30",
       "example": "The company offers a financial incentive to employees who meet their monthly targets.",
       "example_tr": "Şirket, aylık hedeflerine ulaşan çalışanlara maddi bir teşvik sunuyor.",
       "first_seen": "2026-09-16T17:14:08.281855+03:00",
@@ -5918,11 +5918,11 @@
       "ipa": "/ɪnˈsentɪv/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-18",
+      "last_shown_at": "2026-11-29",
       "level": "B2",
       "meaning_tr": "teşvik, güdü, özendirici",
       "pos": "noun",
-      "shown_count": 5,
+      "shown_count": 6,
       "unknown_count": 0,
       "word": "incentive"
     },
@@ -6890,6 +6890,30 @@
       "shown_count": 2,
       "unknown_count": 0,
       "word": "cultivate"
+    },
+    "c0d1fc00fb": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "incompatible with",
+        "fundamentally incompatible"
+      ],
+      "definition_en": "not able to exist or work together successfully",
+      "due": "2026-11-30",
+      "example": "Their business philosophies were completely incompatible, leading to an eventual break up of the partnership.",
+      "example_tr": "İş felsefeleri tamamen uyumsuzdu ve bu da nihayetinde ortaklığın bozulmasına yol açtı.",
+      "first_seen": "2026-11-29T18:39:57.603386+03:00",
+      "id": "c0d1fc00fb",
+      "ipa": "/ˌɪnkəmˈpætəbl/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-11-29",
+      "level": "B2",
+      "meaning_tr": "uyumsuz, bağdaşmayan",
+      "pos": "adjective",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "incompatible"
     },
     "c1aca73cc7": {
       "answered_count": 0,
@@ -8985,7 +9009,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-11-29T01:37:36.248984+03:00",
+  "last_sent_at": "2026-11-29T18:39:57.603386+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
