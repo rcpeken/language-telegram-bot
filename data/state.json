@@ -1658,6 +1658,30 @@
       "unknown_count": 0,
       "word": "plunge"
     },
+    "35bf9d651d": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "subsequent events",
+        "subsequent studies"
+      ],
+      "definition_en": "coming after something else in time or order",
+      "due": "2026-12-01",
+      "example": "The initial experiment failed, but subsequent trials yielded far more promising results.",
+      "example_tr": "İlk deney başarısız oldu, ancak sonraki denemeler çok daha umut verici sonuçlar verdi.",
+      "first_seen": "2026-11-30T01:54:59.616435+03:00",
+      "id": "35bf9d651d",
+      "ipa": "/ˈsʌbsɪkwənt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-11-30",
+      "level": "B2",
+      "meaning_tr": "sonraki, ardından gelen",
+      "pos": "adjective",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "subsequent"
+    },
     "360a7ccb21": {
       "answered_count": 0,
       "box": 1,
@@ -2572,6 +2596,30 @@
       "unknown_count": 0,
       "word": "by virtue of"
     },
+    "5118a005e0": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "concede defeat",
+        "concede a point"
+      ],
+      "definition_en": "to admit that something is true after first denying it",
+      "due": "2026-12-01",
+      "example": "After reviewing the evidence, the candidate was forced to concede defeat in the election.",
+      "example_tr": "Kanıtları inceledikten sonra aday, seçimde yenilgiyi kabullenmek zorunda kaldı.",
+      "first_seen": "2026-11-30T01:54:59.616435+03:00",
+      "id": "5118a005e0",
+      "ipa": "/kənˈsiːd/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-11-30",
+      "level": "C1",
+      "meaning_tr": "kabul etmek, kabullenmek",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "concede"
+    },
     "519903607e": {
       "answered_count": 0,
       "box": 1,
@@ -3369,6 +3417,30 @@
       "shown_count": 4,
       "unknown_count": 0,
       "word": "facilitate"
+    },
+    "651d6cdc2c": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "irrespective of age",
+        "irrespective of background"
+      ],
+      "definition_en": "without considering or being influenced by particular factors",
+      "due": "2026-12-01",
+      "example": "All citizens are entitled to equal healthcare services, irrespective of their income level.",
+      "example_tr": "Tüm vatandaşlar, gelir düzeylerine bakılmaksızın eşit sağlık hizmetlerinden yararlanma hakkına sahiptir.",
+      "first_seen": "2026-11-30T01:54:59.616435+03:00",
+      "id": "651d6cdc2c",
+      "ipa": "/ˌɪrɪˈspektɪv əv/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-11-30",
+      "level": "B2",
+      "meaning_tr": "bakılmaksızın, gözetmeksizin",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "irrespective of"
     },
     "6545f9f085": {
       "answered_count": 0,
@@ -6659,7 +6731,7 @@
         "future implications"
       ],
       "definition_en": "a possible effect or result of an action or decision",
-      "due": "2026-10-19",
+      "due": "2026-12-01",
       "example": "The company needs to consider the financial implications before expanding overseas.",
       "example_tr": "Şirket, yurtdışına açılmadan önce finansal sonuçları dikkate almalıdır.",
       "first_seen": "2026-10-18T14:17:48.400327+03:00",
@@ -6667,11 +6739,11 @@
       "ipa": "/ˌɪm.plɪˈkeɪ.ʃən/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-18",
+      "last_shown_at": "2026-11-30",
       "level": "B2",
       "meaning_tr": "olası sonuç, ima, çıkarım",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "implication"
     },
@@ -6683,7 +6755,7 @@
         "divergence of opinion"
       ],
       "definition_en": "a difference or variation between two or more things",
-      "due": "2026-10-19",
+      "due": "2026-12-01",
       "example": "There is a growing divergence between public opinion and government policies.",
       "example_tr": "Kamuoyu ile hükümet politikaları arasında büyüyen bir farklılaşma var.",
       "first_seen": "2026-10-18T23:51:36.184580+03:00",
@@ -6691,11 +6763,11 @@
       "ipa": "/daɪˈvɜː.dʒəns/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-18",
+      "last_shown_at": "2026-11-30",
       "level": "C1",
       "meaning_tr": "farklılaşma, ayrışma, sapma",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "divergence"
     },
@@ -9009,8 +9081,39 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-11-29T18:39:57.603386+03:00",
-  "pool": [],
+  "last_sent_at": "2026-11-30T01:54:59.616435+03:00",
+  "pool": [
+    {
+      "collocations": [
+        "rapid proliferation",
+        "nuclear proliferation"
+      ],
+      "definition_en": "a rapid increase in the number or amount of something",
+      "example": "The rapid proliferation of digital devices has transformed modern communication methods.",
+      "example_tr": "Dijital cihazların hızlı artışı, modern iletişim yöntemlerini dönüştürdü.",
+      "ipa": "/prəˌlɪfəˈreɪʃn/",
+      "lang": "en",
+      "level": "C1",
+      "meaning_tr": "hızlı artış, çoğalma",
+      "pos": "noun",
+      "word": "proliferation"
+    },
+    {
+      "collocations": [
+        "unequivocally state",
+        "unequivocally condemn"
+      ],
+      "definition_en": "in a way that leaves no doubt or misunderstanding",
+      "example": "The committee unequivocally rejected the proposal due to serious ethical concerns.",
+      "example_tr": "Komite, ciddi etik kaygılar nedeniyle teklifi şüpheye yer bırakmaksızın reddetti.",
+      "ipa": "/ˌʌnɪˈkwɪvəkli/",
+      "lang": "en",
+      "level": "C1",
+      "meaning_tr": "açıkça, şüphesiz",
+      "pos": "adverb",
+      "word": "unequivocally"
+    }
+  ],
   "update_offset": 626511673,
   "version": 1
 }
