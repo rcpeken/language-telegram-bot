@@ -481,6 +481,30 @@
       "unknown_count": 0,
       "word": "allegedly"
     },
+    "14ea919a8e": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "unequivocally state",
+        "unequivocally condemn"
+      ],
+      "definition_en": "in a way that leaves no doubt or misunderstanding",
+      "due": "2026-12-01",
+      "example": "The committee unequivocally rejected the proposal due to serious ethical concerns.",
+      "example_tr": "Komite, ciddi etik kaygılar nedeniyle teklifi şüpheye yer bırakmaksızın reddetti.",
+      "first_seen": "2026-11-30T22:26:24.495415+03:00",
+      "id": "14ea919a8e",
+      "ipa": "/ˌʌnɪˈkwɪvəkli/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-11-30",
+      "level": "C1",
+      "meaning_tr": "açıkça, şüphesiz",
+      "pos": "adverb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "unequivocally"
+    },
     "150bfe2fb9": {
       "answered_count": 0,
       "box": 1,
@@ -7179,6 +7203,30 @@
       "unknown_count": 0,
       "word": "perilous"
     },
+    "cc1d1fb5a2": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "rapid proliferation",
+        "nuclear proliferation"
+      ],
+      "definition_en": "a rapid increase in the number or amount of something",
+      "due": "2026-12-01",
+      "example": "The rapid proliferation of digital devices has transformed modern communication methods.",
+      "example_tr": "Dijital cihazların hızlı artışı, modern iletişim yöntemlerini dönüştürdü.",
+      "first_seen": "2026-11-30T22:26:24.495415+03:00",
+      "id": "cc1d1fb5a2",
+      "ipa": "/prəˌlɪfəˈreɪʃn/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-11-30",
+      "level": "C1",
+      "meaning_tr": "hızlı artış, çoğalma",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "proliferation"
+    },
     "cc7f60c717": {
       "answered_count": 0,
       "box": 1,
@@ -7404,7 +7452,7 @@
         "subtle hint"
       ],
       "definition_en": "Not loud, bright, noticeable, or obvious in any way.",
-      "due": "2026-10-19",
+      "due": "2026-12-01",
       "example": "There was a subtle change in his voice that only his mother noticed.",
       "example_tr": "Sesinde sadece annesinin fark ettiği hafif bir değişiklik vardı.",
       "first_seen": "2026-09-20T19:12:56.042085+03:00",
@@ -7412,11 +7460,11 @@
       "ipa": "/ˈsʌtl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-18",
+      "last_shown_at": "2026-11-30",
       "level": "B2",
       "meaning_tr": "ince, hafif, kolay fark edilmeyen",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "subtle"
     },
@@ -7572,7 +7620,7 @@
         "solicit donations"
       ],
       "definition_en": "to ask someone for money, information, help, or support",
-      "due": "2026-10-19",
+      "due": "2026-12-01",
       "example": "The organization is actively trying to solicit feedback from all its users.",
       "example_tr": "Kuruluş, tüm kullanıcılarından aktif olarak geri bildirim talep etmeye çalışıyor.",
       "first_seen": "2026-10-18T23:51:36.184580+03:00",
@@ -7580,11 +7628,11 @@
       "ipa": "/səˈlɪs.ɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-18",
+      "last_shown_at": "2026-11-30",
       "level": "C1",
       "meaning_tr": "talep etmek, istemek, rica etmek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "solicit"
     },
@@ -9081,39 +9129,8 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-11-30T01:54:59.616435+03:00",
-  "pool": [
-    {
-      "collocations": [
-        "rapid proliferation",
-        "nuclear proliferation"
-      ],
-      "definition_en": "a rapid increase in the number or amount of something",
-      "example": "The rapid proliferation of digital devices has transformed modern communication methods.",
-      "example_tr": "Dijital cihazların hızlı artışı, modern iletişim yöntemlerini dönüştürdü.",
-      "ipa": "/prəˌlɪfəˈreɪʃn/",
-      "lang": "en",
-      "level": "C1",
-      "meaning_tr": "hızlı artış, çoğalma",
-      "pos": "noun",
-      "word": "proliferation"
-    },
-    {
-      "collocations": [
-        "unequivocally state",
-        "unequivocally condemn"
-      ],
-      "definition_en": "in a way that leaves no doubt or misunderstanding",
-      "example": "The committee unequivocally rejected the proposal due to serious ethical concerns.",
-      "example_tr": "Komite, ciddi etik kaygılar nedeniyle teklifi şüpheye yer bırakmaksızın reddetti.",
-      "ipa": "/ˌʌnɪˈkwɪvəkli/",
-      "lang": "en",
-      "level": "C1",
-      "meaning_tr": "açıkça, şüphesiz",
-      "pos": "adverb",
-      "word": "unequivocally"
-    }
-  ],
+  "last_sent_at": "2026-11-30T22:26:24.495415+03:00",
+  "pool": [],
   "update_offset": 626511673,
   "version": 1
 }
