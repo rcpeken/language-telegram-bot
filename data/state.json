@@ -32,7 +32,7 @@
         "scrutinize details"
       ],
       "definition_en": "To examine or inspect something very closely and thoroughly.",
-      "due": "2026-10-20",
+      "due": "2026-12-03",
       "example": "Customers are beginning to closely scrutinize the environmental policies of major brands.",
       "example_tr": "Müşteriler, büyük markaların çevre politikalarını dikkatle incelemeye başlıyor.",
       "first_seen": "2026-09-21T23:00:55.142227+03:00",
@@ -40,11 +40,11 @@
       "ipa": "/ˈskruːtənaɪz/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-19",
+      "last_shown_at": "2026-12-02",
       "level": "C1",
       "meaning_tr": "dikkatle incelemek, mercek altına almak",
       "pos": "verb",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "scrutinize"
     },
@@ -513,7 +513,7 @@
         "stop abruptly"
       ],
       "definition_en": "In a sudden and unexpected way, often without warning.",
-      "due": "2026-10-20",
+      "due": "2026-12-03",
       "example": "The presentation ended abruptly when the fire alarm suddenly started ringing.",
       "example_tr": "Yangın alarmı aniden çalmaya başladığında sunum aniden sona erdi.",
       "first_seen": "2026-09-21T23:00:55.142227+03:00",
@@ -521,11 +521,11 @@
       "ipa": "/əˈbrʌptli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-19",
+      "last_shown_at": "2026-12-02",
       "level": "B2",
       "meaning_tr": "aniden, birdenbire, pat diye",
       "pos": "adverb",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "abruptly"
     },
@@ -1320,6 +1320,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "unearth"
+    },
+    "297a46fff8": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "fall behind schedule",
+        "fall behind in work"
+      ],
+      "definition_en": "to fail to keep up with a pace, schedule, or standard",
+      "due": "2026-12-03",
+      "example": "If you miss too many classes, you might easily fall behind in your coursework.",
+      "example_tr": "Çok fazla ders kaçırırsanız, ders yükünüzde kolayca geride kalabilirsiniz.",
+      "first_seen": "2026-12-02T08:01:30.064890+03:00",
+      "id": "297a46fff8",
+      "ipa": "/fɔːl bɪˈhaɪnd/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-02",
+      "level": "B2",
+      "meaning_tr": "geride kalmak, yetişememek",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "fall behind"
     },
     "2a9e8e98f3": {
       "answered_count": 0,
@@ -5491,6 +5515,30 @@
       "unknown_count": 0,
       "word": "precedent"
     },
+    "9a602f1e29": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "irrevocable decision",
+        "irrevocable damage"
+      ],
+      "definition_en": "not able to be changed, reversed, or recovered",
+      "due": "2026-12-03",
+      "example": "Signing the contract will result in an irrevocable decision for both parties.",
+      "example_tr": "Sözleşmeyi imzalamak, her iki taraf için de geri dönülemez bir karar ile sonuçlanacaktır.",
+      "first_seen": "2026-12-02T08:01:30.064890+03:00",
+      "id": "9a602f1e29",
+      "ipa": "/ɪˈrevəkəbl/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-02",
+      "level": "C1",
+      "meaning_tr": "geri dönülemez, değiştirilemez",
+      "pos": "adjective",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "irrevocable"
+    },
     "9a74f5df09": {
       "answered_count": 0,
       "box": 1,
@@ -9129,7 +9177,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-02T05:54:04.690787+03:00",
+  "last_sent_at": "2026-12-02T08:01:30.064890+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
