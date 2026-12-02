@@ -7764,7 +7764,7 @@
         "detrimental impact"
       ],
       "definition_en": "Causing harm or damage to something.",
-      "due": "2026-10-19",
+      "due": "2026-12-03",
       "example": "Excessive consumption of sugar can have a detrimental effect on your health.",
       "example_tr": "Aşırı şeker tüketiminin sağlığınız üzerinde zararlı bir etkisi olabilir.",
       "first_seen": "2026-09-20T23:53:42.065471+03:00",
@@ -7772,11 +7772,11 @@
       "ipa": "/ˌdetrɪˈmentl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-18",
+      "last_shown_at": "2026-12-02",
       "level": "C1",
       "meaning_tr": "zararlı, hasar veren",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "detrimental"
     },
@@ -8605,7 +8605,7 @@
         "exacerbate tension"
       ],
       "definition_en": "to make a problem or bad situation worse",
-      "due": "2026-10-19",
+      "due": "2026-12-03",
       "example": "The heavy rain will exacerbate the already severe traffic problems in the city.",
       "example_tr": "Şiddetli yağmur, şehirdeki zaten ciddi olan trafik sorunlarını kötüleştirecek.",
       "first_seen": "2026-10-18T14:17:48.400327+03:00",
@@ -8613,11 +8613,11 @@
       "ipa": "/ɪɡˈzæs.ə.beɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-18",
+      "last_shown_at": "2026-12-02",
       "level": "C1",
       "meaning_tr": "kötüleştirmek, şiddetlendirmek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "exacerbate"
     },
@@ -9129,7 +9129,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-11-30T22:26:24.495415+03:00",
+  "last_sent_at": "2026-12-02T05:54:04.690787+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
