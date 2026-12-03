@@ -945,7 +945,7 @@
         "take someone for granted"
       ],
       "definition_en": "To value something too lightly or fail to appreciate its true worth.",
-      "due": "2026-10-20",
+      "due": "2026-12-04",
       "example": "We often take our health for granted until we actually get sick.",
       "example_tr": "Genellikle gerçekten hastalanana kadar sağlığımızın değerini bilmeyiz.",
       "first_seen": "2026-09-21T15:57:00.954283+03:00",
@@ -953,11 +953,11 @@
       "ipa": "/teɪk fɔː(r) ˈɡrɑːntɪd/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-19",
+      "last_shown_at": "2026-12-03",
       "level": "B2",
       "meaning_tr": "hafife almak, değerini bilmemek, cepte keklik görmek",
       "pos": "phrase",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "take for granted"
     },
@@ -1401,7 +1401,7 @@
         "instigate an investigation"
       ],
       "definition_en": "to bring about or initiate an action or event",
-      "due": "2026-10-20",
+      "due": "2026-12-04",
       "example": "The board decided to instigate a full investigation into the matter.",
       "example_tr": "Yönetim kurulu konuyla ilgili tam bir soruşturma başlatmaya karar verdi.",
       "first_seen": "2026-10-19T23:37:13.492061+03:00",
@@ -1409,11 +1409,11 @@
       "ipa": "/ˈɪn.stɪ.ɡeɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-19",
+      "last_shown_at": "2026-12-03",
       "level": "C1",
       "meaning_tr": "başlatmak, körüklemek, teşvik etmek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "instigate"
     },
@@ -9177,7 +9177,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-02T08:01:30.064890+03:00",
+  "last_sent_at": "2026-12-03T10:41:45.540876+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
