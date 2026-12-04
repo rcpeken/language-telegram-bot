@@ -3136,7 +3136,7 @@
         "in a nutshell"
       ],
       "definition_en": "stated in very few words, briefly and clearly",
-      "due": "2026-10-20",
+      "due": "2026-12-05",
       "example": "In a nutshell, the proposed project will reduce costs and save time.",
       "example_tr": "Özetle, önerilen proje maliyetleri düşürecek ve zaman kazandıracak.",
       "first_seen": "2026-10-19T23:37:13.492061+03:00",
@@ -3144,11 +3144,11 @@
       "ipa": "/ɪn ə ˈnʌt.ʃel/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-19",
+      "last_shown_at": "2026-12-04",
       "level": "B2",
       "meaning_tr": "özetle, kısacası",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "in a nutshell"
     },
@@ -3426,7 +3426,7 @@
         "dominant paradigm"
       ],
       "definition_en": "a typical example, pattern, or model of something",
-      "due": "2026-10-20",
+      "due": "2026-12-05",
       "example": "The rise of remote work represents a major paradigm shift in business.",
       "example_tr": "Uzaktan çalışmanın yükselişi, iş dünyasında büyük bir paradigma değişimini temsil ediyor.",
       "first_seen": "2026-10-19T16:30:11.649625+03:00",
@@ -3434,11 +3434,11 @@
       "ipa": "/ˈpær.ə.daɪm/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-19",
+      "last_shown_at": "2026-12-04",
       "level": "C1",
       "meaning_tr": "model, örnek, paradigma",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "paradigm"
     },
@@ -9177,7 +9177,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-03T10:41:45.540876+03:00",
+  "last_sent_at": "2026-12-04T09:58:30.898285+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
