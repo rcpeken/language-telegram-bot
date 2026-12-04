@@ -5693,7 +5693,7 @@
         "delineate boundaries"
       ],
       "definition_en": "to describe or portray something precisely in detail",
-      "due": "2026-10-20",
+      "due": "2026-12-05",
       "example": "The document clearly delineates the duties and responsibilities of each team member.",
       "example_tr": "Belge, her bir takım üyesinin görev ve sorumluluklarını açıkça tanımlamaktadır.",
       "first_seen": "2026-10-19T16:30:11.649625+03:00",
@@ -5701,11 +5701,11 @@
       "ipa": "/dɪˈlɪn.i.eɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-19",
+      "last_shown_at": "2026-12-04",
       "level": "C1",
       "meaning_tr": "anlatmak, hatlarını çizmek, betimlemek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "delineate"
     },
@@ -7331,7 +7331,7 @@
         "astute investor"
       ],
       "definition_en": "having an ability to accurately assess situations to one's advantage",
-      "due": "2026-10-20",
+      "due": "2026-12-05",
       "example": "Her astute business decisions helped the small startup become highly profitable.",
       "example_tr": "Onun zekice iş kararları, küçük girişim şirketinin oldukça karlı hale gelmesine yardımcı oldu.",
       "first_seen": "2026-10-19T23:37:13.492061+03:00",
@@ -7339,11 +7339,11 @@
       "ipa": "/əˈstjuːt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-19",
+      "last_shown_at": "2026-12-04",
       "level": "C1",
       "meaning_tr": "zekice, ferasetli, öngörülü",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "astute"
     },
@@ -9177,7 +9177,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-04T09:58:30.898285+03:00",
+  "last_sent_at": "2026-12-04T19:26:27.800297+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
