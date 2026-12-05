@@ -6705,7 +6705,7 @@
         "unravel a plot"
       ],
       "definition_en": "To find the correct explanation for something that is difficult to understand.",
-      "due": "2026-10-21",
+      "due": "2026-12-06",
       "example": "Detectives worked tirelessly to unravel the mystery behind the sudden disappearance.",
       "example_tr": "Dedektifler, ani kayboluşun arkasındaki gizemi aydınlatmak için yorulmadan çalıştılar.",
       "first_seen": "2026-09-29T00:15:48.191361+03:00",
@@ -6713,11 +6713,11 @@
       "ipa": "/ʌnˈrævəl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-20",
+      "last_shown_at": "2026-12-05",
       "level": "C1",
       "meaning_tr": "çözülmek, aydınlatmak, ortaya çıkarmak",
       "pos": "verb",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "unravel"
     },
@@ -6971,7 +6971,7 @@
         "soothe nerves"
       ],
       "definition_en": "To make someone feel calm or to make pain less severe.",
-      "due": "2026-10-21",
+      "due": "2026-12-06",
       "example": "The gentle music helped to soothe the crying baby after a long day.",
       "example_tr": "Hafif müzik, uzun bir günün ardından ağlayan bebeği sakinleştirmeye yardımcı oldu.",
       "first_seen": "2026-09-29T00:15:48.191361+03:00",
@@ -6979,11 +6979,11 @@
       "ipa": "/suːð/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-20",
+      "last_shown_at": "2026-12-05",
       "level": "B2",
       "meaning_tr": "yatıştırmak, sakinleştirmek, dindirmek",
       "pos": "verb",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "soothe"
     },
@@ -9249,7 +9249,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-05T02:33:18.340012+03:00",
+  "last_sent_at": "2026-12-05T18:44:55.834026+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
