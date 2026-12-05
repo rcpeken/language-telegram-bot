@@ -48,6 +48,30 @@
       "unknown_count": 0,
       "word": "scrutinize"
     },
+    "0170a8010c": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "accommodate needs",
+        "accommodate guests"
+      ],
+      "definition_en": "to provide enough space for someone or to satisfy a specific need",
+      "due": "2026-12-07",
+      "example": "The new hotel can accommodate over five hundred guests during the peak holiday season.",
+      "example_tr": "Yeni otel, yoğun tatil sezonunda beş yüzün üzerinde konuğu ağırlayabilir.",
+      "first_seen": "2026-12-06T01:51:47.407985+03:00",
+      "id": "0170a8010c",
+      "ipa": "/əˈkɒm.ə.deɪt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-06",
+      "level": "B2",
+      "meaning_tr": "barındırmak, karşılamak, ağırlamak",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "accommodate"
+    },
     "024f2097f1": {
       "answered_count": 0,
       "box": 1,
@@ -1681,6 +1705,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "threshold"
+    },
+    "35882df0ac": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "by all accounts",
+        "by all accounts successful"
+      ],
+      "definition_en": "according to what other people say or what reports indicate",
+      "due": "2026-12-07",
+      "example": "By all accounts, the new CEO has made impressive improvements since taking office.",
+      "example_tr": "Söylenenlere bakılırsa, yeni CEO göreve geldiğinden beri etkileyici iyileştirmeler yaptı.",
+      "first_seen": "2026-12-06T01:51:47.407985+03:00",
+      "id": "35882df0ac",
+      "ipa": "/baɪ ɔːl əˈkaʊnts/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-06",
+      "level": "C1",
+      "meaning_tr": "söylenenlere bakılırsa, herkesin söylediğine göre",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "by all accounts"
     },
     "3595ca993f": {
       "answered_count": 0,
@@ -6625,6 +6673,30 @@
       "unknown_count": 0,
       "word": "imminent"
     },
+    "b9448d2c4d": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "stumble upon an idea",
+        "stumble upon evidence"
+      ],
+      "definition_en": "to discover something unexpectedly or by chance",
+      "due": "2026-12-07",
+      "example": "While cleaning the attic, she stumbled upon a box of old historical photographs.",
+      "example_tr": "Tavan arasını temizlerken, tesadüfen eski tarihi fotoğraflardan oluşan bir kutu buldu.",
+      "first_seen": "2026-12-06T01:51:47.407985+03:00",
+      "id": "b9448d2c4d",
+      "ipa": "/ˈstʌm.bəl əˈpɒn/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-06",
+      "level": "B2",
+      "meaning_tr": "tesadüfen bulmak, denk gelmek",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "stumble upon"
+    },
     "b9e6645398": {
       "answered_count": 0,
       "box": 1,
@@ -8028,7 +8100,7 @@
         "jeopardize a relationship"
       ],
       "definition_en": "To put something such as a plan or system in danger of being damaged or destroyed.",
-      "due": "2026-10-21",
+      "due": "2026-12-07",
       "example": "Missing this deadline could jeopardize the entire project and cost us millions.",
       "example_tr": "Bu teslim tarihini kaçırmak tüm projeyi tehlikeye atabilir ve bize milyonlara mal olabilir.",
       "first_seen": "2026-09-20T19:12:56.042085+03:00",
@@ -8036,11 +8108,11 @@
       "ipa": "/ˈdʒepərdaɪz/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-20",
+      "last_shown_at": "2026-12-06",
       "level": "C1",
       "meaning_tr": "tehlikeye atmak, riske sokmak",
       "pos": "verb",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "jeopardize"
     },
@@ -8557,7 +8629,7 @@
         "viable option"
       ],
       "definition_en": "Capable of working successfully; feasible or practical.",
-      "due": "2026-10-21",
+      "due": "2026-12-07",
       "example": "The committee is looking for a viable alternative to the current transport system.",
       "example_tr": "Komite, mevcut ulaşım sistemine uygulanabilir bir alternatif arıyor.",
       "first_seen": "2026-09-20T23:53:42.065471+03:00",
@@ -8565,11 +8637,11 @@
       "ipa": "/ˈvaɪəbl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-20",
+      "last_shown_at": "2026-12-06",
       "level": "C1",
       "meaning_tr": "uygulanabilir, geçerli, yaşayabilir",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "viable"
     },
@@ -9249,7 +9321,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-05T18:44:55.834026+03:00",
+  "last_sent_at": "2026-12-06T01:51:47.407985+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
