@@ -553,6 +553,30 @@
       "unknown_count": 0,
       "word": "abruptly"
     },
+    "1550121e4d": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "desperate plight",
+        "plight of refugees"
+      ],
+      "definition_en": "a sad, dangerous, or difficult situation that someone is in",
+      "due": "2026-12-07",
+      "example": "The documentary drew public attention to the desperate plight of endangered wild animals.",
+      "example_tr": "Belgesel, nesli tükenmekte olan vahşi hayvanların çaresiz durumuna kamuoyunun dikkatini çekti.",
+      "first_seen": "2026-12-06T18:46:06.404348+03:00",
+      "id": "1550121e4d",
+      "ipa": "/plaɪt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-06",
+      "level": "C1",
+      "meaning_tr": "zor durum, acıklı hal",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "plight"
+    },
     "1627fa3972": {
       "answered_count": 0,
       "box": 1,
@@ -1545,7 +1569,7 @@
         "overcome adversity"
       ],
       "definition_en": "A difficult or unpleasant situation or set of circumstances.",
-      "due": "2026-10-22",
+      "due": "2026-12-07",
       "example": "She showed great courage and determination when facing adversity during her career.",
       "example_tr": "Kariyeri boyunca zorluklarla karşılaştığında büyük bir cesaret ve kararlılık gösterdi.",
       "first_seen": "2026-09-21T15:57:00.954283+03:00",
@@ -1553,11 +1577,11 @@
       "ipa": "/ədˈvɜːsəti/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-21",
+      "last_shown_at": "2026-12-06",
       "level": "C1",
       "meaning_tr": "zorluk, sıkıntı, talihsizlik",
       "pos": "noun",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "adversity"
     },
@@ -1642,7 +1666,7 @@
         "seem inevitable"
       ],
       "definition_en": "Certain to happen and impossible to avoid.",
-      "due": "2026-10-22",
+      "due": "2026-12-07",
       "example": "With such heavy rain, a delay in the flight schedule was inevitable.",
       "example_tr": "Böylesine şiddetli yağmurda, uçuş planındaki bir gecikme kaçınılmazdı.",
       "first_seen": "2026-09-17T14:49:12.236690+03:00",
@@ -1650,11 +1674,11 @@
       "ipa": "/ɪnˈevɪtəbl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-21",
+      "last_shown_at": "2026-12-06",
       "level": "B2",
       "meaning_tr": "kaçınılmaz",
       "pos": "adjective",
-      "shown_count": 5,
+      "shown_count": 6,
       "unknown_count": 0,
       "word": "inevitable"
     },
@@ -5878,6 +5902,30 @@
       "unknown_count": 0,
       "word": "coincidentally"
     },
+    "a0adb4ddd6": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "capitalize on an opportunity",
+        "capitalize on success"
+      ],
+      "definition_en": "to take advantage of a situation or resource for one's benefit",
+      "due": "2026-12-07",
+      "example": "The startup managed to capitalize on the growing demand for online delivery services.",
+      "example_tr": "Girişim, çevrim içi teslimat hizmetlerine yönelik artan talepten yararlanmayı başardı.",
+      "first_seen": "2026-12-06T18:46:06.404348+03:00",
+      "id": "a0adb4ddd6",
+      "ipa": "/ˈkæp.ɪ.təl.aɪz ɒn/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-06",
+      "level": "B2",
+      "meaning_tr": "yararlanmak, fırsata çevirmek",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "capitalize on"
+    },
     "a1c84c5902": {
       "answered_count": 0,
       "box": 1,
@@ -9321,7 +9369,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-06T01:51:47.407985+03:00",
+  "last_sent_at": "2026-12-06T18:46:06.404348+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
