@@ -249,7 +249,7 @@
         "examine superficially"
       ],
       "definition_en": "In a way that is only on the surface and not deep or complete.",
-      "due": "2026-10-23",
+      "due": "2026-12-09",
       "example": "The two cultures appear superficially similar, but they have very different core values.",
       "example_tr": "İki kültür yüzeysel olarak benzer görünüyor, ancak çok farklı temel değerlere sahipler.",
       "first_seen": "2026-09-22T20:01:38.397678+03:00",
@@ -257,11 +257,11 @@
       "ipa": "/ˌsuːpəˈfɪʃəli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-08",
       "level": "C1",
       "meaning_tr": "yüzeysel olarak, görünüşte",
       "pos": "adverb",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "superficially"
     },
@@ -297,7 +297,7 @@
         "deviate significantly"
       ],
       "definition_en": "To do something that is different from the usual or common way of behaving.",
-      "due": "2026-10-23",
+      "due": "2026-12-09",
       "example": "We should not deviate from our original plan unless it is absolutely necessary.",
       "example_tr": "Kesinlikle gerekli olmadıkça orijinal planımızdan sapmamalıyız.",
       "first_seen": "2026-10-01T16:27:32.506890+03:00",
@@ -305,11 +305,11 @@
       "ipa": "/ˈdiːvieɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-08",
       "level": "C1",
       "meaning_tr": "sapmak, yönünü değiştirmek",
       "pos": "verb",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "deviate"
     },
@@ -9369,7 +9369,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-07T22:49:49.699023+03:00",
+  "last_sent_at": "2026-12-08T21:41:38.041197+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
