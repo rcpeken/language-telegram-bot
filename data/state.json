@@ -465,7 +465,7 @@
         "affluent area"
       ],
       "definition_en": "having a lot of money or owning many expensive things",
-      "due": "2026-10-23",
+      "due": "2026-12-11",
       "example": "The company decided to open its luxury store in an affluent neighborhood of London.",
       "example_tr": "Şirket, lüks mağazasını Londra'nın varlıklı bir semtinde açmaya karar verdi.",
       "first_seen": "2026-10-22T15:01:25.254389+03:00",
@@ -473,11 +473,11 @@
       "ipa": "/ˈæf.lu.ənt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-10",
       "level": "C1",
       "meaning_tr": "zengin, refah içinde, varlıklı",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "affluent"
     },
@@ -777,7 +777,7 @@
         "feel hesitant"
       ],
       "definition_en": "slow to act or speak because of uncertainty or unwillingness",
-      "due": "2026-10-23",
+      "due": "2026-12-11",
       "example": "She was initially hesitant to accept the job offer because of the long commute.",
       "example_tr": "Uzak yoldan gidip gelme yüzünden iş teklifini kabul etme konusunda başlangıçta tereddütlüydü.",
       "first_seen": "2026-10-22T20:16:36.571567+03:00",
@@ -785,11 +785,11 @@
       "ipa": "/ˈhez.ɪ.tənt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-10",
       "level": "B2",
       "meaning_tr": "tereddütlü, kararsız, çekimser",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "hesitant"
     },
@@ -9369,7 +9369,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-08T21:41:38.041197+03:00",
+  "last_sent_at": "2026-12-10T00:15:24.038183+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
