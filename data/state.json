@@ -1321,6 +1321,30 @@
       "unknown_count": 0,
       "word": "paradox"
     },
+    "286c5290b8": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "suffer a setback",
+        "minor setback"
+      ],
+      "definition_en": "a problem that delays progress or makes a situation worse",
+      "due": "2026-12-12",
+      "example": "Despite experiencing a minor setback, the team finished the construction project on schedule.",
+      "example_tr": "Küçük bir aksaklık yaşamasına rağmen ekip, inşaat projesini zamanında tamamladı.",
+      "first_seen": "2026-12-11T01:59:19.525067+03:00",
+      "id": "286c5290b8",
+      "ipa": "/ˈset.bæk/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-11",
+      "level": "B2",
+      "meaning_tr": "aksaklık, gerileme",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "setback"
+    },
     "29336dd63c": {
       "answered_count": 0,
       "box": 1,
@@ -2316,7 +2340,7 @@
         "disparity between"
       ],
       "definition_en": "A noticeable and usually unfair difference or lack of similarity between two things.",
-      "due": "2026-10-23",
+      "due": "2026-12-12",
       "example": "There is still a significant economic disparity between the northern and southern regions.",
       "example_tr": "Kuzey ve güney bölgeleri arasında hala önemli bir ekonomik eşitsizlik var.",
       "first_seen": "2026-10-01T16:27:32.506890+03:00",
@@ -2324,11 +2348,11 @@
       "ipa": "/dɪˈspærəti/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-11",
       "level": "C1",
       "meaning_tr": "eşitsizlik, farklılık, uçurum",
       "pos": "noun",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "disparity"
     },
@@ -2355,6 +2379,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "backbone"
+    },
+    "45bcbfe2e6": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "exemplify the spirit",
+        "exemplify good practice"
+      ],
+      "definition_en": "to be a typical or perfect example of something",
+      "due": "2026-12-12",
+      "example": "Her dedication and hard work exemplify the core values of our corporate culture.",
+      "example_tr": "O'nun adanmışlığı ve sıkı çalışması, kurum kültürümüzün temel değerlerini örneklemektedir.",
+      "first_seen": "2026-12-11T01:59:19.525067+03:00",
+      "id": "45bcbfe2e6",
+      "ipa": "/ɪɡˈzem.plɪ.faɪ/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-11",
+      "level": "C1",
+      "meaning_tr": "örneklemek, örnek oluşturmak",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "exemplify"
     },
     "467b5dceda": {
       "answered_count": 0,
@@ -2484,7 +2532,7 @@
         "be at a crossroads"
       ],
       "definition_en": "at a point where an important decision must be made",
-      "due": "2026-10-23",
+      "due": "2026-12-12",
       "example": "After finishing university, David felt he was at a crossroads regarding his future career.",
       "example_tr": "Üniversiteyi bitirdikten sonra David, gelecekteki kariyeri konusunda bir dönüm noktasında olduğunu hissetti.",
       "first_seen": "2026-10-22T20:16:36.571567+03:00",
@@ -2492,11 +2540,11 @@
       "ipa": "/æt ə ˈkrɒs.rəʊdz/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-11",
       "level": "B2",
       "meaning_tr": "karar aşamasında, dönüm noktasında",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "at a crossroads"
     },
@@ -4887,6 +4935,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "in lieu of"
+    },
+    "8762a30268": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "by the same token",
+        "apply by the same token"
+      ],
+      "definition_en": "for the same reasons or in a similar way",
+      "due": "2026-12-12",
+      "example": "Employees must work hard, but by the same token, managers should respect their rest hours.",
+      "example_tr": "Çalışanlar çok çalışmalı, ancak aynı şekilde yöneticiler de onların dinlenme saatlerine saygı duymalıdır.",
+      "first_seen": "2026-12-11T01:59:19.525067+03:00",
+      "id": "8762a30268",
+      "ipa": "/baɪ ðə seɪm ˈtəʊ.kən/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-11",
+      "level": "C1",
+      "meaning_tr": "aynı şekilde, buna paralel olarak",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "by the same token"
     },
     "87ad5a8d1e": {
       "answered_count": 0,
@@ -9369,8 +9441,39 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-10T00:15:24.038183+03:00",
-  "pool": [],
+  "last_sent_at": "2026-12-11T01:59:19.525067+03:00",
+  "pool": [
+    {
+      "collocations": [
+        "paradoxically enough",
+        "paradoxically lead to"
+      ],
+      "definition_en": "in a way that seems contradictory or impossible but may be true",
+      "example": "Paradoxically, the strict laws actually led to an increase in crime across the region.",
+      "example_tr": "Çelişkili bir şekilde, katı yasalar aslında bölge genelinde suç oranında bir artışa yol açtı.",
+      "ipa": "/ˌpær.əˈdɒk.sɪ.kəl.i/",
+      "lang": "en",
+      "level": "C1",
+      "meaning_tr": "çelişkili bir şekilde",
+      "pos": "adverb",
+      "word": "paradoxically"
+    },
+    {
+      "collocations": [
+        "the upshot of",
+        "final upshot"
+      ],
+      "definition_en": "the final outcome or result of a discussion, sequence of events, or process",
+      "example": "The upshot of the lengthy discussion was an agreement to restructure the entire department.",
+      "example_tr": "Uzun tartışmanın sonucu, tüm departmanın yeniden yapılandırılması yönünde bir anlaşma oldu.",
+      "ipa": "/ˈʌp.ʃɒt/",
+      "lang": "en",
+      "level": "C1",
+      "meaning_tr": "sonuç, netice",
+      "pos": "noun",
+      "word": "upshot"
+    }
+  ],
   "update_offset": 626511673,
   "version": 1
 }
