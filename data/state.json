@@ -2676,7 +2676,7 @@
         "vague answer"
       ],
       "definition_en": "Not clearly expressed, known, described, or decided.",
-      "due": "2026-10-23",
+      "due": "2026-12-13",
       "example": "The manager gave a very vague explanation about the reasons for the delay.",
       "example_tr": "Müdür, gecikmenin nedenleri hakkında çok belirsiz bir açıklama yaptı.",
       "first_seen": "2026-09-18T00:27:29.467923+03:00",
@@ -2684,11 +2684,11 @@
       "ipa": "/veɪɡ/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-12",
       "level": "B2",
       "meaning_tr": "belirsiz, net olmayan, muğlak",
       "pos": "adjective",
-      "shown_count": 4,
+      "shown_count": 5,
       "unknown_count": 0,
       "word": "vague"
     },
@@ -3038,7 +3038,7 @@
         "move swiftly"
       ],
       "definition_en": "moving or happening with high speed and efficiency",
-      "due": "2026-10-23",
+      "due": "2026-12-13",
       "example": "The emergency services reacted swiftly to minimize the damage caused by the sudden flood.",
       "example_tr": "Acil servisler, ani selin neden olduğu hasarı en aza indirmek için hızla harekete geçti.",
       "first_seen": "2026-10-22T15:01:25.254389+03:00",
@@ -3046,11 +3046,11 @@
       "ipa": "/ˈswɪft.li/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-12",
       "level": "B2",
       "meaning_tr": "hızla, süratle, çabucak",
       "pos": "adverb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "swiftly"
     },
@@ -5538,6 +5538,30 @@
       "unknown_count": 0,
       "word": "discontent"
     },
+    "967b94a693": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "paradoxically enough",
+        "paradoxically lead to"
+      ],
+      "definition_en": "in a way that seems contradictory or impossible but may be true",
+      "due": "2026-12-13",
+      "example": "Paradoxically, the strict laws actually led to an increase in crime across the region.",
+      "example_tr": "Çelişkili bir şekilde, katı yasalar aslında bölge genelinde suç oranında bir artışa yol açtı.",
+      "first_seen": "2026-12-12T02:41:23.375604+03:00",
+      "id": "967b94a693",
+      "ipa": "/ˌpær.əˈdɒk.sɪ.kəl.i/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-12",
+      "level": "C1",
+      "meaning_tr": "çelişkili bir şekilde",
+      "pos": "adverb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "paradoxically"
+    },
     "9720873c32": {
       "answered_count": 0,
       "box": 1,
@@ -6261,6 +6285,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "prerequisite"
+    },
+    "a860b3409d": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "the upshot of",
+        "final upshot"
+      ],
+      "definition_en": "the final outcome or result of a discussion, sequence of events, or process",
+      "due": "2026-12-13",
+      "example": "The upshot of the lengthy discussion was an agreement to restructure the entire department.",
+      "example_tr": "Uzun tartışmanın sonucu, tüm departmanın yeniden yapılandırılması yönünde bir anlaşma oldu.",
+      "first_seen": "2026-12-12T02:41:23.375604+03:00",
+      "id": "a860b3409d",
+      "ipa": "/ˈʌp.ʃɒt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-12",
+      "level": "C1",
+      "meaning_tr": "sonuç, netice",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "upshot"
     },
     "a87bbffed8": {
       "answered_count": 0,
@@ -9441,39 +9489,8 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-11T01:59:19.525067+03:00",
-  "pool": [
-    {
-      "collocations": [
-        "paradoxically enough",
-        "paradoxically lead to"
-      ],
-      "definition_en": "in a way that seems contradictory or impossible but may be true",
-      "example": "Paradoxically, the strict laws actually led to an increase in crime across the region.",
-      "example_tr": "Çelişkili bir şekilde, katı yasalar aslında bölge genelinde suç oranında bir artışa yol açtı.",
-      "ipa": "/ˌpær.əˈdɒk.sɪ.kəl.i/",
-      "lang": "en",
-      "level": "C1",
-      "meaning_tr": "çelişkili bir şekilde",
-      "pos": "adverb",
-      "word": "paradoxically"
-    },
-    {
-      "collocations": [
-        "the upshot of",
-        "final upshot"
-      ],
-      "definition_en": "the final outcome or result of a discussion, sequence of events, or process",
-      "example": "The upshot of the lengthy discussion was an agreement to restructure the entire department.",
-      "example_tr": "Uzun tartışmanın sonucu, tüm departmanın yeniden yapılandırılması yönünde bir anlaşma oldu.",
-      "ipa": "/ˈʌp.ʃɒt/",
-      "lang": "en",
-      "level": "C1",
-      "meaning_tr": "sonuç, netice",
-      "pos": "noun",
-      "word": "upshot"
-    }
-  ],
+  "last_sent_at": "2026-12-12T02:41:23.375604+03:00",
+  "pool": [],
   "update_offset": 626511673,
   "version": 1
 }
