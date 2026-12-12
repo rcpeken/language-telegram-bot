@@ -4026,7 +4026,7 @@
         "seem obvious in retrospect"
       ],
       "definition_en": "thinking about a past event with a new understanding",
-      "due": "2026-10-23",
+      "due": "2026-12-14",
       "example": "In retrospect, we should have spent more time planning the project before launching it.",
       "example_tr": "Geriye dönüp bakıldığında, projeyi başlatmadan önce planlamaya daha fazla zaman ayırmalıydık.",
       "first_seen": "2026-10-22T00:47:42.910778+03:00",
@@ -4034,11 +4034,11 @@
       "ipa": "/ɪn ˈret.rə.spekt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-13",
       "level": "C1",
       "meaning_tr": "geriye dönüp bakıldığında, geçmişe bakılırsa",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "in retrospect"
     },
@@ -4367,7 +4367,7 @@
         "public discourse"
       ],
       "definition_en": "Serious and formal speech or writing on a particular subject.",
-      "due": "2026-10-23",
+      "due": "2026-12-14",
       "example": "Political discourse has changed significantly since the rise of popular social media platforms.",
       "example_tr": "Siyasi söylem, popüler sosyal medya platformlarının yükselişinden bu yana önemli ölçüde değişti.",
       "first_seen": "2026-09-21T23:00:55.142227+03:00",
@@ -4375,11 +4375,11 @@
       "ipa": "/ˈdɪskɔːs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-13",
       "level": "C1",
       "meaning_tr": "söylem, söyleşi, konuşma",
       "pos": "noun",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "discourse"
     },
@@ -9489,7 +9489,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-12T02:41:23.375604+03:00",
+  "last_sent_at": "2026-12-13T01:23:47.633585+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
