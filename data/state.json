@@ -385,6 +385,30 @@
       "unknown_count": 0,
       "word": "unwavering"
     },
+    "104ed35cec": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "counteract effects",
+        "counteract the threat"
+      ],
+      "definition_en": "to act in opposition to something in order to reduce its effect",
+      "due": "2026-12-15",
+      "example": "Regular exercise can help counteract the negative physical effects of a sedentary job.",
+      "example_tr": "Düzenli egzersiz, masa başı bir işin olumsuz fiziksel etkilerine karşı koymaya yardımcı olabilir.",
+      "first_seen": "2026-12-14T00:52:00.160805+03:00",
+      "id": "104ed35cec",
+      "ipa": "/ˌkaʊn.tərˈækt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-14",
+      "level": "C1",
+      "meaning_tr": "etkisini azaltmak, karşı koymak",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "counteract"
+    },
     "1089b629f2": {
       "answered_count": 0,
       "box": 1,
@@ -432,6 +456,30 @@
       "shown_count": 3,
       "unknown_count": 0,
       "word": "on behalf of"
+    },
+    "12d6f8b8b4": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "at loggerheads over",
+        "be at loggerheads"
+      ],
+      "definition_en": "in strong disagreement or conflict with someone over an issue",
+      "due": "2026-12-15",
+      "example": "The union and management remain at loggerheads over proposed changes to working hours.",
+      "example_tr": "Sendika ve yönetim, çalışma saatlerinde önerilen değişiklikler konusunda anlaşmazlık içinde kalmaya devam ediyor.",
+      "first_seen": "2026-12-14T00:52:00.160805+03:00",
+      "id": "12d6f8b8b4",
+      "ipa": "/ət ˈlɒɡ.ə.hedz/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-14",
+      "level": "C1",
+      "meaning_tr": "anlaşmazlık içinde, uzlaşamaz durumda",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "at loggerheads"
     },
     "14aeea5092": {
       "answered_count": 0,
@@ -2619,6 +2667,30 @@
       "shown_count": 5,
       "unknown_count": 0,
       "word": "mutually"
+    },
+    "4d3c731a44": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "adversely affect",
+        "adversely impact"
+      ],
+      "definition_en": "in a way that is negative, harmful, or unfavourable",
+      "due": "2026-12-15",
+      "example": "The severe winter storm adversely affected public transportation across the entire state.",
+      "example_tr": "Şiddetli kış fırtınası, tüm eyalette toplu taşımayı olumsuz yönde etkiledi.",
+      "first_seen": "2026-12-14T00:52:00.160805+03:00",
+      "id": "4d3c731a44",
+      "ipa": "/ədˈvɜːs.li/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-14",
+      "level": "C1",
+      "meaning_tr": "olumsuz yönde, kötü şekilde",
+      "pos": "adverb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "adversely"
     },
     "4ecdf8c38c": {
       "answered_count": 0,
@@ -5425,7 +5497,7 @@
         "surpass limits"
       ],
       "definition_en": "to become better, greater, or stronger than someone or something else",
-      "due": "2026-10-23",
+      "due": "2026-12-15",
       "example": "Our annual profits managed to surpass all initial expectations set by the board members.",
       "example_tr": "Yıllık kârımız, yönetim kurulu üyeleri tarafından belirlenen ilk beklentilerin hepsini aşmayı başardı.",
       "first_seen": "2026-10-22T20:16:36.571567+03:00",
@@ -5433,11 +5505,11 @@
       "ipa": "/səˈpɑːs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-14",
       "level": "C1",
       "meaning_tr": "aşmak, geride bırakmak, üstün gelmek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "surpass"
     },
@@ -5450,7 +5522,7 @@
         "retrieve lost files"
       ],
       "definition_en": "To find and bring back something, especially from a place where it was lost.",
-      "due": "2026-10-23",
+      "due": "2026-12-15",
       "example": "The software allows users to easily retrieve deleted files from their hard drives.",
       "example_tr": "Yazılım, kullanıcıların silinen dosyaları sabit disklerinden kolayca geri almasını sağlar.",
       "first_seen": "2026-10-01T23:22:20.246454+03:00",
@@ -5458,11 +5530,11 @@
       "ipa": "/rɪˈtriːv/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-14",
       "level": "C1",
       "meaning_tr": "geri almak, kurtarmak, erişmek",
       "pos": "verb",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "retrieve"
     },
@@ -9489,7 +9561,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-13T01:23:47.633585+03:00",
+  "last_sent_at": "2026-12-14T00:52:00.160805+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
