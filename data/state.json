@@ -225,7 +225,7 @@
         "cheaper in the long run"
       ],
       "definition_en": "At a time that is far in the future, rather than in the present.",
-      "due": "2026-10-24",
+      "due": "2026-12-16",
       "example": "Investing in renewable energy will save a lot of money in the long run.",
       "example_tr": "Yenilenebilir enerjiye yatırım yapmak uzun vadede çok para kazandıracaktır.",
       "first_seen": "2026-10-02T22:58:31.006943+03:00",
@@ -233,11 +233,11 @@
       "ipa": "/ɪn ðə lɒŋ rʌn/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-15",
       "level": "B2",
       "meaning_tr": "uzun vadede, eninde sonunda",
       "pos": "phrase",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "in the long run"
     },
@@ -8581,7 +8581,7 @@
         "great perseverance"
       ],
       "definition_en": "continued effort to do something despite difficulties or delays",
-      "due": "2026-10-23",
+      "due": "2026-12-16",
       "example": "Through hard work and perseverance, she finally achieved her goal of becoming a surgeon.",
       "example_tr": "Çok çalışma ve azim sayesinde nihayet cerrah olma hedefine ulaştı.",
       "first_seen": "2026-10-22T00:47:42.910778+03:00",
@@ -8589,11 +8589,11 @@
       "ipa": "/ˌpɜː.sɪˈvɪə.rəns/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-15",
       "level": "B2",
       "meaning_tr": "azim, kararlılık, sebat",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "perseverance"
     },
@@ -9561,7 +9561,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-15T05:01:36.859174+03:00",
+  "last_sent_at": "2026-12-15T07:04:36.347654+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
