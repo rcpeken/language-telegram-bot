@@ -6727,7 +6727,7 @@
         "high turnout"
       ],
       "definition_en": "the number of people who attend an event or vote in an election",
-      "due": "2026-10-23",
+      "due": "2026-12-16",
       "example": "The election saw a remarkably high turnout despite the terrible weather conditions yesterday.",
       "example_tr": "Dünkü berbat hava koşullarına rağmen seçimde oldukça yüksek bir katılım oranı görüldü.",
       "first_seen": "2026-10-22T15:01:25.254389+03:00",
@@ -6735,11 +6735,11 @@
       "ipa": "/ˈtɜːn.aʊt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-15",
       "level": "C1",
       "meaning_tr": "katılım oranı, kalabalık, katılanlar",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "turnout"
     },
@@ -8388,7 +8388,7 @@
         "disrupt plans"
       ],
       "definition_en": "to interrupt an event, activity, or process by causing disturbance",
-      "due": "2026-10-23",
+      "due": "2026-12-16",
       "example": "Heavy snowfall began to disrupt public transportation across the city early this morning.",
       "example_tr": "Yoğun kar yağışı bu sabah erken saatlerde şehir genelinde toplu taşımayı aksatmaya başladı.",
       "first_seen": "2026-10-22T00:47:42.910778+03:00",
@@ -8396,11 +8396,11 @@
       "ipa": "/dɪsˈrʌpt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-22",
+      "last_shown_at": "2026-12-15",
       "level": "B2",
       "meaning_tr": "bozmak, aksatmak, kesintiye uğratmak",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "disrupt"
     },
@@ -9561,7 +9561,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-14T00:52:00.160805+03:00",
+  "last_sent_at": "2026-12-15T05:01:36.859174+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
