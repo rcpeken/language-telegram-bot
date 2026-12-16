@@ -1706,6 +1706,30 @@
       "unknown_count": 0,
       "word": "on the heels of"
     },
+    "31e960bd5c": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "disseminate information",
+        "disseminate news"
+      ],
+      "definition_en": "to spread or disperse information widely",
+      "due": "2026-12-17",
+      "example": "The health organization used social media to disseminate vital information quickly.",
+      "example_tr": "Sağlık örgütü hayati bilgileri hızlıca yaymak için sosyal medyayı kullandı.",
+      "first_seen": "2026-12-16T20:21:58.971586+03:00",
+      "id": "31e960bd5c",
+      "ipa": "/dɪˈsemɪneɪt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-16",
+      "level": "C1",
+      "meaning_tr": "yaymak, dağıtmak",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "disseminate"
+    },
     "330f4481a9": {
       "answered_count": 0,
       "box": 1,
@@ -4196,7 +4220,7 @@
         "fail to take into account"
       ],
       "definition_en": "to consider a particular factor when judging a situation or making plans",
-      "due": "2026-10-24",
+      "due": "2026-12-17",
       "example": "You must take into account all additional expenses before agreeing to the business proposal.",
       "example_tr": "İş teklifini kabul etmeden önce tüm ek masrafları hesaba katmalısınız.",
       "first_seen": "2026-10-23T00:42:24.192696+03:00",
@@ -4204,11 +4228,11 @@
       "ipa": "/teɪk ˈɪn.tuː əˈkaʊnt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-16",
       "level": "B2",
       "meaning_tr": "dikkate almak, hesaba katmak",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "take into account"
     },
@@ -4848,7 +4872,7 @@
         "stagnant wages"
       ],
       "definition_en": "showing no activity, growth, movement, or development",
-      "due": "2026-10-24",
+      "due": "2026-12-17",
       "example": "The economy remained largely stagnant throughout the third quarter of this fiscal year.",
       "example_tr": "Ekonomi, bu mali yılın üçüncü çeyreği boyunca büyük ölçüde durgun kaldı.",
       "first_seen": "2026-10-23T14:46:59.531636+03:00",
@@ -4856,11 +4880,11 @@
       "ipa": "/ˈstæɡ.nənt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-16",
       "level": "C1",
       "meaning_tr": "durgun, gelişmeyen, hareketsiz",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "stagnant"
     },
@@ -9561,7 +9585,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-16T05:26:43.605974+03:00",
+  "last_sent_at": "2026-12-16T20:21:58.971586+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
