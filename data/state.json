@@ -1257,7 +1257,7 @@
         "overcome an obstacle"
       ],
       "definition_en": "Something that blocks your way or prevents progress.",
-      "due": "2026-10-24",
+      "due": "2026-12-17",
       "example": "Lack of funding remains the main obstacle to starting this innovative project.",
       "example_tr": "Finansman eksikliği, bu yenilikçi projeye başlamanın önündeki temel engel olmaya devam ediyor.",
       "first_seen": "2026-09-22T20:01:38.397678+03:00",
@@ -1265,11 +1265,11 @@
       "ipa": "/ˈɒbstəkl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-16",
       "level": "B2",
       "meaning_tr": "engel, mani",
       "pos": "noun",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "obstacle"
     },
@@ -2628,7 +2628,7 @@
         "investigate thoroughly"
       ],
       "definition_en": "completely, meticulously, and with great attention to detail",
-      "due": "2026-10-24",
+      "due": "2026-12-17",
       "example": "The police investigated the scene thoroughly to collect all possible pieces of evidence.",
       "example_tr": "Polis, olası tüm kanıt parçalarını toplamak için olay yerini etraflıca inceledi.",
       "first_seen": "2026-10-23T14:46:59.531636+03:00",
@@ -2636,11 +2636,11 @@
       "ipa": "/ˈθʌr.ə.li/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-16",
       "level": "B2",
       "meaning_tr": "etraflıca, tamamen, iyice",
       "pos": "adverb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "thoroughly"
     },
@@ -9561,7 +9561,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-15T07:04:36.347654+03:00",
+  "last_sent_at": "2026-12-16T05:26:43.605974+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
