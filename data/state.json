@@ -4944,7 +4944,7 @@
         "underlying issue"
       ],
       "definition_en": "real but not immediately obvious base of a situation or problem",
-      "due": "2026-10-24",
+      "due": "2026-12-18",
       "example": "Doctors are working to identify the underlying cause of her sudden physical illness.",
       "example_tr": "Doktorlar, onun ani fiziksel rahatsızlığının altında yatan nedeni belirlemek için çalışıyorlar.",
       "first_seen": "2026-10-23T00:42:24.192696+03:00",
@@ -4952,11 +4952,11 @@
       "ipa": "/ˌʌn.dəˈlaɪ.ɪŋ/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-17",
       "level": "B2",
       "meaning_tr": "altında yatan, temel, asıl",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "underlying"
     },
@@ -5113,7 +5113,7 @@
         "morally imperative"
       ],
       "definition_en": "Extremely important or urgent, needing immediate attention.",
-      "due": "2026-10-24",
+      "due": "2026-12-18",
       "example": "It is imperative that we reach a decision before the deadline tomorrow.",
       "example_tr": "Yarınki son teslim tarihinden önce bir karara varmamız son derece önemlidir.",
       "first_seen": "2026-10-23T20:14:26.555271+03:00",
@@ -5121,11 +5121,11 @@
       "ipa": "/ɪmˈperətɪv/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-17",
       "level": "C1",
       "meaning_tr": "zorunlu, çok önemli, hayati",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "imperative"
     },
@@ -9585,7 +9585,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-16T20:21:58.971586+03:00",
+  "last_sent_at": "2026-12-17T03:16:28.331403+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
