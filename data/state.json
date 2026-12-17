@@ -72,6 +72,30 @@
       "unknown_count": 0,
       "word": "accommodate"
     },
+    "017964b19a": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "popular fallacy",
+        "logical fallacy"
+      ],
+      "definition_en": "a mistaken belief or a failure in reasoning that renders an argument invalid",
+      "due": "2026-12-18",
+      "example": "The idea that money guarantees happiness is a common psychological fallacy.",
+      "example_tr": "Paranın mutluluğu garanti ettiği fikri yaygın bir psikolojik yanılgıdır.",
+      "first_seen": "2026-12-17T16:21:05.712278+03:00",
+      "id": "017964b19a",
+      "ipa": "/ˈfæləsi/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-17",
+      "level": "C1",
+      "meaning_tr": "yanılgı, mantık hatası",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "fallacy"
+    },
     "024f2097f1": {
       "answered_count": 0,
       "box": 1,
@@ -2956,6 +2980,30 @@
       "unknown_count": 0,
       "word": "scrutiny"
     },
+    "51ab61b852": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "propensity to",
+        "propensity for"
+      ],
+      "definition_en": "a natural inclination or tendency to behave in a particular way",
+      "due": "2026-12-18",
+      "example": "Some people have a natural propensity to take risks in business situations.",
+      "example_tr": "Bazı insanların iş durumlarında risk alma konusunda doğal bir eğilimi vardır.",
+      "first_seen": "2026-12-17T16:21:05.712278+03:00",
+      "id": "51ab61b852",
+      "ipa": "/prəˈpensəti/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-17",
+      "level": "C1",
+      "meaning_tr": "eğilim, meyil",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "propensity"
+    },
     "52ce49305c": {
       "answered_count": 0,
       "box": 1,
@@ -5273,6 +5321,30 @@
       "unknown_count": 0,
       "word": "contemplate"
     },
+    "8de753f4cb": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "improve markedly",
+        "markedly different"
+      ],
+      "definition_en": "in a very clear and noticeable way",
+      "due": "2026-12-18",
+      "example": "Customer satisfaction rates improved markedly after the software was updated.",
+      "example_tr": "Yazılım güncellendikten sonra müşteri memnuniyet oranları belirgin şekilde arttı.",
+      "first_seen": "2026-12-17T16:21:05.712278+03:00",
+      "id": "8de753f4cb",
+      "ipa": "/ˈmɑːkɪdli/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-17",
+      "level": "C1",
+      "meaning_tr": "belirgin şekilde, göze çarpar şekilde",
+      "pos": "adverb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "markedly"
+    },
     "8f51bb293e": {
       "answered_count": 0,
       "box": 1,
@@ -5909,7 +5981,7 @@
         "challenge preconceptions"
       ],
       "definition_en": "an idea formed before having full knowledge or evidence about something",
-      "due": "2026-10-24",
+      "due": "2026-12-18",
       "example": "Traveling abroad helped him challenge many of his original preconceptions about other cultures.",
       "example_tr": "Yurtdışına seyahat etmek, diğer kültürler hakkındaki birçok asılsız peşin fikrini sorgulamasına yardımcı oldu.",
       "first_seen": "2026-10-23T00:42:24.192696+03:00",
@@ -5917,11 +5989,11 @@
       "ipa": "/ˌpriː.kənˈsep.ʃən/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-17",
       "level": "C1",
       "meaning_tr": "peşin fikir, önyargı, ön kabul",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "preconception"
     },
@@ -6198,7 +6270,7 @@
         "prevalent attitude"
       ],
       "definition_en": "Widely existing, accepted, or practiced in a particular place or time.",
-      "due": "2026-10-24",
+      "due": "2026-12-18",
       "example": "Remote working has become highly prevalent in the technology sector over recent years.",
       "example_tr": "Uzaktan çalışma, son yıllarda teknoloji sektöründe oldukça yaygın hale geldi.",
       "first_seen": "2026-09-21T15:57:00.954283+03:00",
@@ -6206,11 +6278,11 @@
       "ipa": "/ˈprevələnt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-17",
       "level": "C1",
       "meaning_tr": "yaygın, genel, hakim",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "prevalent"
     },
@@ -9585,8 +9657,24 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-17T03:16:28.331403+03:00",
-  "pool": [],
+  "last_sent_at": "2026-12-17T16:21:05.712278+03:00",
+  "pool": [
+    {
+      "collocations": [
+        "take a heavy toll",
+        "take a toll on"
+      ],
+      "definition_en": "to cause damage, suffering, or hardship to someone or something over time",
+      "example": "Working long hours without adequate sleep will take a toll on your health.",
+      "example_tr": "Yeterli uyku almadan uzun saatler çalışmak sağlığınızı olumsuz etkileyecektir.",
+      "ipa": "/teɪk ə təʊl ɒn/",
+      "lang": "en",
+      "level": "C1",
+      "meaning_tr": "olumsuz etkilemek, yıpratmak",
+      "pos": "phrase",
+      "word": "take a toll on"
+    }
+  ],
   "update_offset": 626511673,
   "version": 1
 }
