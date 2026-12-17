@@ -4575,6 +4575,30 @@
       "unknown_count": 0,
       "word": "deter"
     },
+    "7912ed05d9": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "take a heavy toll",
+        "take a toll on"
+      ],
+      "definition_en": "to cause damage, suffering, or hardship to someone or something over time",
+      "due": "2026-12-18",
+      "example": "Working long hours without adequate sleep will take a toll on your health.",
+      "example_tr": "Yeterli uyku almadan uzun saatler çalışmak sağlığınızı olumsuz etkileyecektir.",
+      "first_seen": "2026-12-17T22:46:43.170597+03:00",
+      "id": "7912ed05d9",
+      "ipa": "/teɪk ə təʊl ɒn/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-17",
+      "level": "C1",
+      "meaning_tr": "olumsuz etkilemek, yıpratmak",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "take a toll on"
+    },
     "79c5672c8b": {
       "answered_count": 0,
       "box": 1,
@@ -6510,7 +6534,7 @@
         "relocate abroad"
       ],
       "definition_en": "to move to a new place to live or conduct business",
-      "due": "2026-10-24",
+      "due": "2026-12-18",
       "example": "The firm decided to relocate its regional headquarters to a larger facility downtown.",
       "example_tr": "Firma, bölge merkezini şehir merkezindeki daha büyük bir tesise taşımaya karar verdi.",
       "first_seen": "2026-10-23T14:46:59.531636+03:00",
@@ -6518,11 +6542,11 @@
       "ipa": "/ˌriː.ləʊˈkeɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-17",
       "level": "B2",
       "meaning_tr": "taşınmak, yerini değiştirmek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "relocate"
     },
@@ -6969,7 +6993,7 @@
         "virtually eliminated"
       ],
       "definition_en": "Almost or nearly; for all practical purposes.",
-      "due": "2026-10-24",
+      "due": "2026-12-18",
       "example": "It is virtually impossible to complete this complex project in just one day.",
       "example_tr": "Bu karmaşık projeyi sadece bir günde tamamlamak neredeyse imkansızdır.",
       "first_seen": "2026-10-01T23:22:20.246454+03:00",
@@ -6977,11 +7001,11 @@
       "ipa": "/ˈvɜːtʃuəli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-17",
       "level": "B2",
       "meaning_tr": "neredeyse, hemen hemen, sanal olarak",
       "pos": "adverb",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "virtually"
     },
@@ -9657,24 +9681,8 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-17T16:21:05.712278+03:00",
-  "pool": [
-    {
-      "collocations": [
-        "take a heavy toll",
-        "take a toll on"
-      ],
-      "definition_en": "to cause damage, suffering, or hardship to someone or something over time",
-      "example": "Working long hours without adequate sleep will take a toll on your health.",
-      "example_tr": "Yeterli uyku almadan uzun saatler çalışmak sağlığınızı olumsuz etkileyecektir.",
-      "ipa": "/teɪk ə təʊl ɒn/",
-      "lang": "en",
-      "level": "C1",
-      "meaning_tr": "olumsuz etkilemek, yıpratmak",
-      "pos": "phrase",
-      "word": "take a toll on"
-    }
-  ],
+  "last_sent_at": "2026-12-17T22:46:43.170597+03:00",
+  "pool": [],
   "update_offset": 626511673,
   "version": 1
 }
