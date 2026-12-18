@@ -7451,7 +7451,7 @@
         "utterly perplexed"
       ],
       "definition_en": "Confused and anxious because you are unable to understand something.",
-      "due": "2026-10-24",
+      "due": "2026-12-19",
       "example": "The teacher looked perplexed when none of the students could answer the simple question.",
       "example_tr": "Öğrencilerin hiçbiri basit soruyu cevaplayamadığında öğretmen şaşkın görünüyordu.",
       "first_seen": "2026-10-01T16:27:32.506890+03:00",
@@ -7459,11 +7459,11 @@
       "ipa": "/pəˈplekst/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-18",
       "level": "B2",
       "meaning_tr": "şaşkın, kafası karışmış",
       "pos": "adjective",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "perplexed"
     },
@@ -7683,6 +7683,30 @@
       "unknown_count": 0,
       "word": "come to terms with"
     },
+    "c93cb7fc38": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "unanimously approved",
+        "unanimously agreed"
+      ],
+      "definition_en": "with the agreement of all people involved in a vote or decision",
+      "due": "2026-12-19",
+      "example": "The board members unanimously voted to approve the proposed merger with their rival firm.",
+      "example_tr": "Yönetim kurulu üyeleri, rakip şirketle teklif edilen birleşmeyi onaylamak için oy birliğiyle oy kullandı.",
+      "first_seen": "2026-12-18T15:56:43.965804+03:00",
+      "id": "c93cb7fc38",
+      "ipa": "/juːˈnænɪməsli/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-18",
+      "level": "C1",
+      "meaning_tr": "oy birliğiyle",
+      "pos": "adverb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "unanimously"
+    },
     "c9da2179cb": {
       "answered_count": 0,
       "box": 1,
@@ -7811,7 +7835,7 @@
         "shed light on the mystery"
       ],
       "definition_en": "To provide information or an explanation that makes something easier to understand.",
-      "due": "2026-10-24",
+      "due": "2026-12-19",
       "example": "This new scientific study will hopefully shed light on the causes of the disease.",
       "example_tr": "Bu yeni bilimsel çalışma umuyoruz ki hastalığın nedenlerine ışık tutacak.",
       "first_seen": "2026-10-01T23:22:20.246454+03:00",
@@ -7819,11 +7843,11 @@
       "ipa": "/ʃed laɪt ɒn/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-18",
       "level": "C1",
       "meaning_tr": "ışık tutmak, aydınlatmak, açıklık getirmek",
       "pos": "phrase",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "shed light on"
     },
@@ -9681,7 +9705,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-17T22:46:43.170597+03:00",
+  "last_sent_at": "2026-12-18T15:56:43.965804+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
