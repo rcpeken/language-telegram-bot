@@ -1681,6 +1681,30 @@
       "unknown_count": 0,
       "word": "adversity"
     },
+    "2fba0a8265": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "struggle to make ends meet",
+        "barely make ends meet"
+      ],
+      "definition_en": "to earn just enough money to pay for your basic needs",
+      "due": "2026-12-19",
+      "example": "Many families struggle to make ends meet due to the rising costs of basic groceries.",
+      "example_tr": "Birçok aile, temel gıda maddelerinin artan maliyetleri nedeniyle geçinmekte zorlanıyor.",
+      "first_seen": "2026-12-18T22:49:09.124851+03:00",
+      "id": "2fba0a8265",
+      "ipa": "/meɪk endz miːt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-18",
+      "level": "B2",
+      "meaning_tr": "geçinmek, iki yakasını bir araya getirmek",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "make ends meet"
+    },
     "3001b0ffdc": {
       "answered_count": 0,
       "box": 1,
@@ -2883,6 +2907,30 @@
       "shown_count": 2,
       "unknown_count": 0,
       "word": "by virtue of"
+    },
+    "51120cecde": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "remain intact",
+        "keep intact"
+      ],
+      "definition_en": "not damaged or destroyed; remaining complete and whole",
+      "due": "2026-12-19",
+      "example": "Remarkably, the ancient vase remained completely intact after falling off the tall display shelf.",
+      "example_tr": "Hayret verici bir şekilde, antik vazo yüksek sergi rafından düştükten sonra tamamen sağlam kaldı.",
+      "first_seen": "2026-12-18T22:49:09.124851+03:00",
+      "id": "51120cecde",
+      "ipa": "/ɪnˈtækt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-18",
+      "level": "B2",
+      "meaning_tr": "bozulmamış, eksiksiz, sağlam",
+      "pos": "adjective",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "intact"
     },
     "5118a005e0": {
       "answered_count": 0,
@@ -7883,7 +7931,7 @@
         "customer retention"
       ],
       "definition_en": "The continued possession, use, or control of something.",
-      "due": "2026-10-24",
+      "due": "2026-12-19",
       "example": "The company introduced new benefits to improve employee retention rates.",
       "example_tr": "Şirket, çalışanları elde tutma oranlarını artırmak için yeni yan haklar sundu.",
       "first_seen": "2026-10-23T20:14:26.555271+03:00",
@@ -7891,11 +7939,11 @@
       "ipa": "/rɪˈtenʃn/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-18",
       "level": "C1",
       "meaning_tr": "elde tutma, muhafaza etme",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "retention"
     },
@@ -8412,7 +8460,7 @@
         "allocate budget"
       ],
       "definition_en": "To set apart or give a portion of something for a specific purpose.",
-      "due": "2026-10-24",
+      "due": "2026-12-19",
       "example": "The government decided to allocate more funds to public education this year.",
       "example_tr": "Hükümet bu yıl kamu eğitimine daha fazla fon tahsis etmeye karar verdi.",
       "first_seen": "2026-10-23T20:14:26.555271+03:00",
@@ -8420,11 +8468,11 @@
       "ipa": "/ˈæləkeɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-23",
+      "last_shown_at": "2026-12-18",
       "level": "B2",
       "meaning_tr": "tahsis etmek, ayırmak",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "allocate"
     },
@@ -9705,7 +9753,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-18T15:56:43.965804+03:00",
+  "last_sent_at": "2026-12-18T22:49:09.124851+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
