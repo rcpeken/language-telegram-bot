@@ -2580,7 +2580,7 @@
         "unveil a product"
       ],
       "definition_en": "To show or introduce a new plan, product, or system to the public.",
-      "due": "2026-10-25",
+      "due": "2026-12-21",
       "example": "The tech giant plans to unveil its new smartphone model next week.",
       "example_tr": "Teknoloji devi, önümüzdeki hafta yeni akıllı telefon modelini tanıtmayı planlıyor.",
       "first_seen": "2026-09-22T20:01:38.397678+03:00",
@@ -2588,11 +2588,11 @@
       "ipa": "/ˌʌnˈveɪl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-20",
       "level": "B2",
       "meaning_tr": "tanıtmak, açığa çıkarmak, örtüsünü kaldırmak",
       "pos": "verb",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "unveil"
     },
@@ -2868,7 +2868,7 @@
         "formidable opponent"
       ],
       "definition_en": "Inspiring respect or fear through being impressively large, powerful, or capable.",
-      "due": "2026-10-25",
+      "due": "2026-12-21",
       "example": "The young athlete faced a formidable opponent in the final round of tournament.",
       "example_tr": "Genç sporcu, turnuvanın son turunda zorlu bir rakiple karşılaştı.",
       "first_seen": "2026-10-24T19:02:05.566628+03:00",
@@ -2876,11 +2876,11 @@
       "ipa": "/ˈfɔːrmɪdəbl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-20",
       "level": "C1",
       "meaning_tr": "zorlu, heybetli, korkutan",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "formidable"
     },
@@ -9825,7 +9825,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-19T20:56:20.126322+03:00",
+  "last_sent_at": "2026-12-20T01:35:25.317367+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
