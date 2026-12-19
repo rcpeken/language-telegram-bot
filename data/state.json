@@ -2194,7 +2194,7 @@
         "vividly depict"
       ],
       "definition_en": "To represent or show someone or something in a picture or story.",
-      "due": "2026-10-25",
+      "due": "2026-12-20",
       "example": "The documentary accurately depicts the challenges faced by small business owners.",
       "example_tr": "Belgesel, küçük işletme sahiplerinin karşılaştığı zorlukları doğru bir şekilde tasvir ediyor.",
       "first_seen": "2026-10-24T14:12:19.067752+03:00",
@@ -2202,11 +2202,11 @@
       "ipa": "/dɪˈpɪkt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-19",
       "level": "B2",
       "meaning_tr": "betimlemek, tasvir etmek, resmetmek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "depict"
     },
@@ -2411,7 +2411,7 @@
         "highly hazardous"
       ],
       "definition_en": "Dangerous and involving risk, especially to someone's health or safety.",
-      "due": "2026-10-25",
+      "due": "2026-12-20",
       "example": "Workers wear protective clothing because they handle highly hazardous chemical substances daily.",
       "example_tr": "İşçiler, günlük olarak son derece tehlikeli kimyasal maddelerle çalıştıkları için koruyucu kıyafet giyerler.",
       "first_seen": "2026-10-02T22:58:31.006943+03:00",
@@ -2419,11 +2419,11 @@
       "ipa": "/ˈhæzədəs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-19",
       "level": "B2",
       "meaning_tr": "tehlikeli, riskli",
       "pos": "adjective",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "hazardous"
     },
@@ -6141,6 +6141,30 @@
       "unknown_count": 0,
       "word": "delineate"
     },
+    "9ea9de7523": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "high prevalence",
+        "increasing prevalence"
+      ],
+      "definition_en": "the fact or condition of being widespread or common in a population",
+      "due": "2026-12-20",
+      "example": "Researchers are investigating the increasing prevalence of sleep disorders among teenagers.",
+      "example_tr": "Araştırmacılar, gençler arasında uyku bozukluklarının artan yaygınlığını araştırıyor.",
+      "first_seen": "2026-12-19T20:56:20.126322+03:00",
+      "id": "9ea9de7523",
+      "ipa": "/ˈprevələns/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-19",
+      "level": "C1",
+      "meaning_tr": "yaygınlık, sıklık",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "prevalence"
+    },
     "9edacd4be8": {
       "answered_count": 0,
       "box": 1,
@@ -6164,6 +6188,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "counterproductive"
+    },
+    "9f2b2dfcc4": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "fall back on savings",
+        "fall back on a plan"
+      ],
+      "definition_en": "to rely on something for support when main plans fail",
+      "due": "2026-12-20",
+      "example": "Having emergency savings allows families to fall back on financial reserves when needed.",
+      "example_tr": "Acil durum birikiminin olması, ailelerin gerektiğinde finansal rezervlere başvurmasını sağlar.",
+      "first_seen": "2026-12-19T20:56:20.126322+03:00",
+      "id": "9f2b2dfcc4",
+      "ipa": "/fɔːl bæk ɒn/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-19",
+      "level": "B2",
+      "meaning_tr": "başvurmak, sığınmak",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "fall back on"
     },
     "9ff2fb8584": {
       "answered_count": 0,
@@ -7754,6 +7802,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "unanimously"
+    },
+    "c9bd208d50": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "market consolidation",
+        "consolidation of power"
+      ],
+      "definition_en": "the process of combining several items or organizations into a single system",
+      "due": "2026-12-20",
+      "example": "The retail market experienced rapid consolidation as regional companies merged together.",
+      "example_tr": "Perakende pazarı, bölgesel şirketler birleştikçe hızlı bir konsolidasyon yaşadı.",
+      "first_seen": "2026-12-19T20:56:20.126322+03:00",
+      "id": "c9bd208d50",
+      "ipa": "/kənˌsɒlɪˈdeɪʃn/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-19",
+      "level": "C1",
+      "meaning_tr": "birleşme, güçlendirme, pekiştirme",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "consolidation"
     },
     "c9da2179cb": {
       "answered_count": 0,
@@ -9753,7 +9825,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-19T15:25:47.615595+03:00",
+  "last_sent_at": "2026-12-19T20:56:20.126322+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
