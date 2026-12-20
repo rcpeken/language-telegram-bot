@@ -3424,7 +3424,7 @@
         "in the course of discussion"
       ],
       "definition_en": "During the specified process or period of time.",
-      "due": "2026-10-25",
+      "due": "2026-12-21",
       "example": "Several unexpected problems arose in the course of the research project.",
       "example_tr": "Araştırma projesi esnasında beklenmedik birkaç sorun ortaya çıktı.",
       "first_seen": "2026-10-24T00:29:05.090500+03:00",
@@ -3432,11 +3432,11 @@
       "ipa": "/ɪn ðə kɔːs əv/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-20",
       "level": "B2",
       "meaning_tr": "sırasında, esnasında",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "in the course of"
     },
@@ -3954,7 +3954,7 @@
         "high staff turnover"
       ],
       "definition_en": "The total amount of money taken in by a business over a period.",
-      "due": "2026-10-25",
+      "due": "2026-12-21",
       "example": "The company reported a significant increase in annual financial turnover this year.",
       "example_tr": "Şirket bu yıl yıllık finansal cirosunda önemli bir artış bildirdi.",
       "first_seen": "2026-10-24T19:02:05.566628+03:00",
@@ -3962,11 +3962,11 @@
       "ipa": "/ˈtɜːrnəʊvər/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-20",
       "level": "B2",
       "meaning_tr": "ciro, personel devir hızı",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "turnover"
     },
@@ -4984,6 +4984,30 @@
       "unknown_count": 0,
       "word": "downturn"
     },
+    "81333bda26": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "exert pressure",
+        "exert influence"
+      ],
+      "definition_en": "to use power, influence, or physical effort to achieve something",
+      "due": "2026-12-21",
+      "example": "Parents often exert a strong influence on the career choices of their children.",
+      "example_tr": "Ebeveynler sıklıkla çocuklarının kariyer seçimleri üzerinde güçlü bir etki uygular.",
+      "first_seen": "2026-12-20T22:22:55.385793+03:00",
+      "id": "81333bda26",
+      "ipa": "/ɪɡˈzɜːt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-20",
+      "level": "C1",
+      "meaning_tr": "kullanmak, uygulamak, sarf etmek",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "exert"
+    },
     "818123e40b": {
       "answered_count": 0,
       "box": 1,
@@ -5416,6 +5440,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "markedly"
+    },
+    "8e20a3dde0": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "convene a meeting",
+        "convene a conference"
+      ],
+      "definition_en": "to call people together for a formal meeting",
+      "due": "2026-12-21",
+      "example": "The committee will convene next week to discuss the proposed budget changes.",
+      "example_tr": "Komite, önerilen bütçe değişikliklerini tartışmak üzere önümüzdeki hafta toplanacak.",
+      "first_seen": "2026-12-20T22:22:55.385793+03:00",
+      "id": "8e20a3dde0",
+      "ipa": "/kənˈviːn/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-20",
+      "level": "C1",
+      "meaning_tr": "toplanmak, toplantıya çağırmak",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "convene"
     },
     "8f51bb293e": {
       "answered_count": 0,
@@ -9825,7 +9873,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-20T15:32:10.376888+03:00",
+  "last_sent_at": "2026-12-20T22:22:55.385793+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
