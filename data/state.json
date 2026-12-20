@@ -2988,7 +2988,7 @@
         "comply with laws"
       ],
       "definition_en": "To obey a rule, law, order, or request.",
-      "due": "2026-10-25",
+      "due": "2026-12-21",
       "example": "All local businesses must comply with the new environmental regulations by next month.",
       "example_tr": "Tüm yerel işletmeler önümüzdeki aya kadar yeni çevre düzenlemelerine uymak zorundadır.",
       "first_seen": "2026-09-22T14:46:43.129810+03:00",
@@ -2996,11 +2996,11 @@
       "ipa": "/kəmˈplaɪ/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-20",
       "level": "B2",
       "meaning_tr": "uymak, riayet etmek, yerine getirmek",
       "pos": "verb",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "comply"
     },
@@ -3326,7 +3326,7 @@
         "enforce compliance"
       ],
       "definition_en": "To cause a law or rule to be obeyed and followed.",
-      "due": "2026-10-25",
+      "due": "2026-12-21",
       "example": "The police had to enforce strict traffic regulations during the heavy snowfall.",
       "example_tr": "Polis, yoğun kar yağışı sırasında katı trafik kurallarını uygulamak zorunda kaldı.",
       "first_seen": "2026-10-24T00:29:05.090500+03:00",
@@ -3334,11 +3334,11 @@
       "ipa": "/ɪnˈfɔːs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-20",
       "level": "B2",
       "meaning_tr": "uygulamak, yürürlüğe koymak",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "enforce"
     },
@@ -9825,7 +9825,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-20T01:35:25.317367+03:00",
+  "last_sent_at": "2026-12-20T15:32:10.376888+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
