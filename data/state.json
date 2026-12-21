@@ -4413,7 +4413,7 @@
         "impediment to progress"
       ],
       "definition_en": "Something that makes development, movement, or progress difficult or impossible.",
-      "due": "2026-10-25",
+      "due": "2026-12-22",
       "example": "High interest rates can be a major impediment to economic growth and investment.",
       "example_tr": "Yüksek faiz oranları, ekonomik büyüme ve yatırımın önünde büyük bir engel olabilir.",
       "first_seen": "2026-10-02T15:46:02.087448+03:00",
@@ -4421,11 +4421,11 @@
       "ipa": "/ɪmˈpedɪmənt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-21",
       "level": "C1",
       "meaning_tr": "engel, ayak bağı, mani",
       "pos": "noun",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "impediment"
     },
@@ -4511,7 +4511,7 @@
         "seemingly simple"
       ],
       "definition_en": "In a way that appears to be true, even though it may not be.",
-      "due": "2026-10-25",
+      "due": "2026-12-22",
       "example": "They managed to solve the seemingly impossible puzzle in less than ten minutes.",
       "example_tr": "Görünüşte imkansız olan bulmacayı on dakikadan kısa sürede çözmeyi başardılar.",
       "first_seen": "2026-10-02T15:46:02.087448+03:00",
@@ -4519,11 +4519,11 @@
       "ipa": "/ˈsiːmɪŋli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-21",
       "level": "B2",
       "meaning_tr": "görünüşte, görünüşe bakılırsa",
       "pos": "adverb",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "seemingly"
     },
@@ -9873,7 +9873,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-20T22:22:55.385793+03:00",
+  "last_sent_at": "2026-12-21T18:40:51.503253+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
