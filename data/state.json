@@ -6847,7 +6847,7 @@
         "prospective buyer"
       ],
       "definition_en": "Expected or likely to happen or become something in the future.",
-      "due": "2026-10-25",
+      "due": "2026-12-23",
       "example": "The real estate agent showed the apartment to three prospective buyers yesterday.",
       "example_tr": "Emlakçı dün daireyi üç olası alıcıya gösterdi.",
       "first_seen": "2026-10-24T14:12:19.067752+03:00",
@@ -6855,11 +6855,11 @@
       "ipa": "/prəˈspektɪv/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-22",
       "level": "C1",
       "meaning_tr": "muhtemel, olası, aday",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "prospective"
     },
@@ -8845,7 +8845,7 @@
         "indispensable to"
       ],
       "definition_en": "Absolutely necessary or essential, so that you cannot do without it.",
-      "due": "2026-10-25",
+      "due": "2026-12-23",
       "example": "Computers have become an indispensable tool for modern businesses and educational institutions.",
       "example_tr": "Bilgisayarlar modern işletmeler ve eğitim kurumları için vazgeçilmez bir araç haline geldi.",
       "first_seen": "2026-10-02T15:46:02.087448+03:00",
@@ -8853,11 +8853,11 @@
       "ipa": "/ˌɪndɪˈspensəbəl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-22",
       "level": "C1",
       "meaning_tr": "vazgeçilmez, kaçınılmaz, çok gerekli",
       "pos": "adjective",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "indispensable"
     },
@@ -9873,7 +9873,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-22T03:45:17.282436+03:00",
+  "last_sent_at": "2026-12-22T17:16:14.244098+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
