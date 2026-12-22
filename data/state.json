@@ -4920,7 +4920,7 @@
         "tentatively agree"
       ],
       "definition_en": "Subject to further change or not fully agreed upon yet.",
-      "due": "2026-10-25",
+      "due": "2026-12-23",
       "example": "The two companies tentatively agreed on a merger plan next month.",
       "example_tr": "İki şirket gelecek ay birleşme planı üzerinde geçici olarak anlaştı.",
       "first_seen": "2026-10-24T00:29:05.090500+03:00",
@@ -4928,11 +4928,11 @@
       "ipa": "/ˈtentətɪvli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-22",
       "level": "C1",
       "meaning_tr": "geçici olarak, tereddütle",
       "pos": "adverb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "tentatively"
     },
@@ -5377,7 +5377,7 @@
         "know precisely"
       ],
       "definition_en": "Exactly and accurately in every detail.",
-      "due": "2026-10-25",
+      "due": "2026-12-23",
       "example": "The package arrived at precisely three o'clock, just as they had promised.",
       "example_tr": "Paket, tam olarak söz verdikleri gibi saat üçte ulaştı.",
       "first_seen": "2026-09-18T00:27:29.467923+03:00",
@@ -5385,11 +5385,11 @@
       "ipa": "/prɪˈsaɪsli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-22",
       "level": "B2",
       "meaning_tr": "tam olarak, kesinlikle, hassasiyetle",
       "pos": "adverb",
-      "shown_count": 4,
+      "shown_count": 5,
       "unknown_count": 0,
       "word": "precisely"
     },
@@ -9873,7 +9873,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-21T18:40:51.503253+03:00",
+  "last_sent_at": "2026-12-22T03:45:17.282436+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
