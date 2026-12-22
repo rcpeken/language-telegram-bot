@@ -6261,6 +6261,30 @@
       "unknown_count": 0,
       "word": "fall back on"
     },
+    "9f513db009": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "boast a feature",
+        "proudly boast"
+      ],
+      "definition_en": "to possess a feature that is a source of pride",
+      "due": "2026-12-23",
+      "example": "The hotel boasts a magnificent view of the ocean from every room.",
+      "example_tr": "Otel, her odasından muhteşem bir okyanus manzarasına sahiptir.",
+      "first_seen": "2026-12-22T23:52:42.649471+03:00",
+      "id": "9f513db009",
+      "ipa": "/bəʊst/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-22",
+      "level": "B2",
+      "meaning_tr": "sahip olmak, övünmek",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "boast"
+    },
     "9ff2fb8584": {
       "answered_count": 0,
       "box": 1,
@@ -6381,6 +6405,30 @@
       "shown_count": 2,
       "unknown_count": 0,
       "word": "appraise"
+    },
+    "a1f06c3c69": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "bridge the gap between",
+        "attempt to bridge the gap"
+      ],
+      "definition_en": "to reduce the difference or distance between two distinct things",
+      "due": "2026-12-23",
+      "example": "The new policy aims to bridge the gap between rich and poor communities.",
+      "example_tr": "Yeni politika, zengin ve fakir topluluklar arasındaki farkı kapatmayı amaçlıyor.",
+      "first_seen": "2026-12-22T23:52:42.649471+03:00",
+      "id": "a1f06c3c69",
+      "ipa": "/brɪdʒ ðə ɡæp/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-22",
+      "level": "B2",
+      "meaning_tr": "aradaki farkı kapatmak, köprü kurmak",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "bridge the gap"
     },
     "a301f8caac": {
       "answered_count": 0,
@@ -9157,7 +9205,7 @@
         "heavily subsidize"
       ],
       "definition_en": "To support an organization or activity financially to reduce costs.",
-      "due": "2026-10-25",
+      "due": "2026-12-23",
       "example": "The local council agreed to subsidize public transport for elderly citizens.",
       "example_tr": "Yerel meclis, yaşlı vatandaşlar için toplu taşımaya mali destek sağlamayı kabul etti.",
       "first_seen": "2026-10-24T23:56:11.700077+03:00",
@@ -9165,11 +9213,11 @@
       "ipa": "/ˈsʌbsɪdaɪz/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-22",
       "level": "C1",
       "meaning_tr": "sübvanse etmek, mali destek sağlamak",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "subsidize"
     },
@@ -9205,7 +9253,7 @@
         "without detriment to"
       ],
       "definition_en": "The state of being harmed, damaged, or disadvantaged by something.",
-      "due": "2026-10-25",
+      "due": "2026-12-23",
       "example": "Working late every night will eventually be to the detriment of your health.",
       "example_tr": "Her gece geç saatlere kadar çalışmak sonunda sağlığınızın zararına olacaktır.",
       "first_seen": "2026-10-24T14:12:19.067752+03:00",
@@ -9213,11 +9261,11 @@
       "ipa": "/ˈdetrɪmənt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-22",
       "level": "C1",
       "meaning_tr": "zarar, ziyan, dezavantaj",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "detriment"
     },
@@ -9632,6 +9680,30 @@
       "unknown_count": 0,
       "word": "conundrum"
     },
+    "f89ea35570": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "perpetuate stereotypes",
+        "perpetuate a myth"
+      ],
+      "definition_en": "to cause a situation or belief to continue indefinitely",
+      "due": "2026-12-23",
+      "example": "Media coverage can sometimes perpetuate harmful stereotypes about minority groups in society.",
+      "example_tr": "Medya haberleri bazen toplumdaki azınlık grupları hakkındaki zararlı kalıpyargıları sürdürebilir.",
+      "first_seen": "2026-12-22T23:52:42.649471+03:00",
+      "id": "f89ea35570",
+      "ipa": "/pəˈpetʃueɪt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-22",
+      "level": "C1",
+      "meaning_tr": "sürdürmek, idame ettirmek",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "perpetuate"
+    },
     "fac9c0cdb7": {
       "answered_count": 0,
       "box": 1,
@@ -9873,8 +9945,39 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-22T17:16:14.244098+03:00",
-  "pool": [],
+  "last_sent_at": "2026-12-22T23:52:42.649471+03:00",
+  "pool": [
+    {
+      "collocations": [
+        "find common ground",
+        "reach common ground"
+      ],
+      "definition_en": "opinions or interests shared by two opposing groups",
+      "example": "Despite their political differences, both leaders managed to find common ground on economic reform.",
+      "example_tr": "Siyasi farklılıklarına rağmen, her iki lider de ekonomik reform konusunda ortak nokta bulmayı başardı.",
+      "ipa": "/ˈkɒmən ɡraʊnd/",
+      "lang": "en",
+      "level": "B2",
+      "meaning_tr": "ortak nokta, uzlaşı zemini",
+      "pos": "phrase",
+      "word": "common ground"
+    },
+    {
+      "collocations": [
+        "price fluctuation",
+        "wild fluctuation"
+      ],
+      "definition_en": "an irregular variation or change in level or quantity",
+      "example": "Frequent fluctuation in currency values makes international trading unpredictable for small businesses.",
+      "example_tr": "Döviz değerlerindeki sık dalgalanma, uluslararası ticareti küçük işletmeler için öngörülemez hale getiriyor.",
+      "ipa": "/ˌflʌktʃuˈeɪʃn/",
+      "lang": "en",
+      "level": "C1",
+      "meaning_tr": "dalgalanma, değişkenlik, inip çıkma",
+      "pos": "noun",
+      "word": "fluctuation"
+    }
+  ],
   "update_offset": 626511673,
   "version": 1
 }
