@@ -393,7 +393,7 @@
         "unwavering commitment"
       ],
       "definition_en": "remaining firm and constant in support or determination",
-      "due": "2026-10-26",
+      "due": "2026-12-24",
       "example": "She succeeded in her business thanks to the unwavering support of her family.",
       "example_tr": "Ailesinin sarsılmaz desteği sayesinde işinde başarılı oldu.",
       "first_seen": "2026-10-25T14:41:38.195871+03:00",
@@ -401,11 +401,11 @@
       "ipa": "/ʌnˈweɪvərɪŋ/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-23",
       "level": "C1",
       "meaning_tr": "sarsılmaz, kararlı, sabit",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "unwavering"
     },
@@ -561,7 +561,7 @@
         "allegedly involved"
       ],
       "definition_en": "used when something is claimed to be true without proof",
-      "due": "2026-10-26",
+      "due": "2026-12-24",
       "example": "The suspect allegedly stole confidential documents from the company server before quitting.",
       "example_tr": "Şüphelinin istifa etmeden önce şirket sunucusundan gizli belgeleri çaldığı iddia ediliyor.",
       "first_seen": "2026-10-25T19:30:27.173909+03:00",
@@ -569,11 +569,11 @@
       "ipa": "/əˈledʒɪdli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-23",
       "level": "C1",
       "meaning_tr": "iddiaya göre, söylendiğine göre",
       "pos": "adverb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "allegedly"
     },
@@ -1608,6 +1608,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "reportedly"
+    },
+    "2dbce1d270": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "manage single-handedly",
+        "build single-handedly"
+      ],
+      "definition_en": "done without help from anyone else",
+      "due": "2026-12-24",
+      "example": "She single-handedly organized the entire international conference within just two weeks.",
+      "example_tr": "Uluslararası konferansın tamamını sadece iki hafta içinde tek başına organize etti.",
+      "first_seen": "2026-12-23T23:45:13.981207+03:00",
+      "id": "2dbce1d270",
+      "ipa": "/ˌsɪŋɡl ˈhændɪdli/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-23",
+      "level": "B2",
+      "meaning_tr": "tek başına, yardım almadan",
+      "pos": "adverb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "single-handedly"
     },
     "2f2916f101": {
       "answered_count": 0,
@@ -3634,6 +3658,30 @@
       "unknown_count": 0,
       "word": "bear in mind"
     },
+    "61f6e4f695": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "express dissent",
+        "political dissent"
+      ],
+      "definition_en": "strong disagreement with official opinions or common beliefs",
+      "due": "2026-12-24",
+      "example": "The proposed law sparked widespread public dissent and led to peaceful street protests.",
+      "example_tr": "Önerilen yasa tasarısı, kamuoyunda yaygın bir itiraza yol açtı ve barışçıl sokak protestolarına neden oldu.",
+      "first_seen": "2026-12-23T23:45:13.981207+03:00",
+      "id": "61f6e4f695",
+      "ipa": "/dɪˈsent/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-23",
+      "level": "C1",
+      "meaning_tr": "muhalefet, itiraz, görüş ayrılığı",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "dissent"
+    },
     "629b2fde2a": {
       "answered_count": 0,
       "box": 1,
@@ -3993,6 +4041,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "manifest"
+    },
+    "698794951c": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "turn a blind eye to",
+        "refuse to turn a blind eye"
+      ],
+      "definition_en": "to pretend not to notice something wrong or illegal",
+      "due": "2026-12-24",
+      "example": "The manager decided to turn a blind eye to minor tardiness during winter storms.",
+      "example_tr": "Müdür, kış fırtınaları sırasında ufak gecikmelere göz yumma kararı aldı.",
+      "first_seen": "2026-12-23T23:45:13.981207+03:00",
+      "id": "698794951c",
+      "ipa": "/tɜːrn ə blaɪnd aɪ/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-23",
+      "level": "B2",
+      "meaning_tr": "görmezden gelmek, göz yummak",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "turn a blind eye"
     },
     "69902ca127": {
       "answered_count": 0,
@@ -10017,53 +10089,8 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-23T16:58:16.418354+03:00",
+  "last_sent_at": "2026-12-23T23:45:13.981207+03:00",
   "pool": [
-    {
-      "collocations": [
-        "express dissent",
-        "political dissent"
-      ],
-      "definition_en": "strong disagreement with official opinions or common beliefs",
-      "example": "The proposed law sparked widespread public dissent and led to peaceful street protests.",
-      "example_tr": "Önerilen yasa tasarısı, kamuoyunda yaygın bir itiraza yol açtı ve barışçıl sokak protestolarına neden oldu.",
-      "ipa": "/dɪˈsent/",
-      "lang": "en",
-      "level": "C1",
-      "meaning_tr": "muhalefet, itiraz, görüş ayrılığı",
-      "pos": "noun",
-      "word": "dissent"
-    },
-    {
-      "collocations": [
-        "manage single-handedly",
-        "build single-handedly"
-      ],
-      "definition_en": "done without help from anyone else",
-      "example": "She single-handedly organized the entire international conference within just two weeks.",
-      "example_tr": "Uluslararası konferansın tamamını sadece iki hafta içinde tek başına organize etti.",
-      "ipa": "/ˌsɪŋɡl ˈhændɪdli/",
-      "lang": "en",
-      "level": "B2",
-      "meaning_tr": "tek başına, yardım almadan",
-      "pos": "adverb",
-      "word": "single-handedly"
-    },
-    {
-      "collocations": [
-        "turn a blind eye to",
-        "refuse to turn a blind eye"
-      ],
-      "definition_en": "to pretend not to notice something wrong or illegal",
-      "example": "The manager decided to turn a blind eye to minor tardiness during winter storms.",
-      "example_tr": "Müdür, kış fırtınaları sırasında ufak gecikmelere göz yumma kararı aldı.",
-      "ipa": "/tɜːrn ə blaɪnd aɪ/",
-      "lang": "en",
-      "level": "B2",
-      "meaning_tr": "görmezden gelmek, göz yummak",
-      "pos": "phrase",
-      "word": "turn a blind eye"
-    },
     {
       "collocations": [
         "reach an impasse",
