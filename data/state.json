@@ -7201,6 +7201,30 @@
       "unknown_count": 0,
       "word": "virtually"
     },
+    "b7fa0796b3": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "find common ground",
+        "reach common ground"
+      ],
+      "definition_en": "opinions or interests shared by two opposing groups",
+      "due": "2026-12-24",
+      "example": "Despite their political differences, both leaders managed to find common ground on economic reform.",
+      "example_tr": "Siyasi farklılıklarına rağmen, her iki lider de ekonomik reform konusunda ortak nokta bulmayı başardı.",
+      "first_seen": "2026-12-23T16:58:16.418354+03:00",
+      "id": "b7fa0796b3",
+      "ipa": "/ˈkɒmən ɡraʊnd/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-23",
+      "level": "B2",
+      "meaning_tr": "ortak nokta, uzlaşı zemini",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "common ground"
+    },
     "b8466b4745": {
       "answered_count": 0,
       "box": 1,
@@ -7296,6 +7320,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "for the time being"
+    },
+    "ba370c70ce": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "price fluctuation",
+        "wild fluctuation"
+      ],
+      "definition_en": "an irregular variation or change in level or quantity",
+      "due": "2026-12-24",
+      "example": "Frequent fluctuation in currency values makes international trading unpredictable for small businesses.",
+      "example_tr": "Döviz değerlerindeki sık dalgalanma, uluslararası ticareti küçük işletmeler için öngörülemez hale getiriyor.",
+      "first_seen": "2026-12-23T16:58:16.418354+03:00",
+      "id": "ba370c70ce",
+      "ipa": "/ˌflʌktʃuˈeɪʃn/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-23",
+      "level": "C1",
+      "meaning_tr": "dalgalanma, değişkenlik, inip çıkma",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "fluctuation"
     },
     "ba89bfecfa": {
       "answered_count": 0,
@@ -7658,6 +7706,30 @@
       "shown_count": 3,
       "unknown_count": 0,
       "word": "perplexed"
+    },
+    "bedfb7c517": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "completely disregard",
+        "disregard warnings"
+      ],
+      "definition_en": "to ignore something or treat it as unimportant",
+      "due": "2026-12-24",
+      "example": "You should not disregard safety protocols when working with heavy industrial equipment.",
+      "example_tr": "Ağır sanayi ekipmanlarıyla çalışırken güvenlik kurallarını göz ardı etmemelisiniz.",
+      "first_seen": "2026-12-23T16:58:16.418354+03:00",
+      "id": "bedfb7c517",
+      "ipa": "/ˌdɪsrɪˈɡɑːrd/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-23",
+      "level": "B2",
+      "meaning_tr": "göz ardı etmek, hiçe saymak",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "disregard"
     },
     "c021e42988": {
       "answered_count": 0,
@@ -9615,7 +9687,7 @@
         "for the sake of simplicity"
       ],
       "definition_en": "Out of consideration for, or in order to help or improve.",
-      "due": "2026-10-25",
+      "due": "2026-12-24",
       "example": "They decided to move to the countryside for the sake of their children.",
       "example_tr": "Çocuklarının hatırına kırsala taşınmaya karar verdiler.",
       "first_seen": "2026-10-24T19:02:05.566628+03:00",
@@ -9623,11 +9695,11 @@
       "ipa": "/fə ðə seɪk əv/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-23",
       "level": "B2",
       "meaning_tr": "uğruna, hatırına, adına",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "for the sake of"
     },
@@ -9928,7 +10000,7 @@
         "or conversely"
       ],
       "definition_en": "Used to introduce a statement that contrasts with a previous statement.",
-      "due": "2026-10-25",
+      "due": "2026-12-24",
       "example": "Some people enjoy cold weather; conversely, others prefer warm summer temperatures.",
       "example_tr": "Bazı insanlar soğuk havaları sever; aksine, diğerleri sıcak yaz sıcaklıklarını tercih eder.",
       "first_seen": "2026-10-24T23:56:11.700077+03:00",
@@ -9936,46 +10008,76 @@
       "ipa": "/ˈkɒnvɜːsli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-24",
+      "last_shown_at": "2026-12-23",
       "level": "C1",
       "meaning_tr": "aksine, bunun tersine",
       "pos": "adverb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-22T23:52:42.649471+03:00",
+  "last_sent_at": "2026-12-23T16:58:16.418354+03:00",
   "pool": [
     {
       "collocations": [
-        "find common ground",
-        "reach common ground"
+        "express dissent",
+        "political dissent"
       ],
-      "definition_en": "opinions or interests shared by two opposing groups",
-      "example": "Despite their political differences, both leaders managed to find common ground on economic reform.",
-      "example_tr": "Siyasi farklılıklarına rağmen, her iki lider de ekonomik reform konusunda ortak nokta bulmayı başardı.",
-      "ipa": "/ˈkɒmən ɡraʊnd/",
+      "definition_en": "strong disagreement with official opinions or common beliefs",
+      "example": "The proposed law sparked widespread public dissent and led to peaceful street protests.",
+      "example_tr": "Önerilen yasa tasarısı, kamuoyunda yaygın bir itiraza yol açtı ve barışçıl sokak protestolarına neden oldu.",
+      "ipa": "/dɪˈsent/",
       "lang": "en",
-      "level": "B2",
-      "meaning_tr": "ortak nokta, uzlaşı zemini",
-      "pos": "phrase",
-      "word": "common ground"
+      "level": "C1",
+      "meaning_tr": "muhalefet, itiraz, görüş ayrılığı",
+      "pos": "noun",
+      "word": "dissent"
     },
     {
       "collocations": [
-        "price fluctuation",
-        "wild fluctuation"
+        "manage single-handedly",
+        "build single-handedly"
       ],
-      "definition_en": "an irregular variation or change in level or quantity",
-      "example": "Frequent fluctuation in currency values makes international trading unpredictable for small businesses.",
-      "example_tr": "Döviz değerlerindeki sık dalgalanma, uluslararası ticareti küçük işletmeler için öngörülemez hale getiriyor.",
-      "ipa": "/ˌflʌktʃuˈeɪʃn/",
+      "definition_en": "done without help from anyone else",
+      "example": "She single-handedly organized the entire international conference within just two weeks.",
+      "example_tr": "Uluslararası konferansın tamamını sadece iki hafta içinde tek başına organize etti.",
+      "ipa": "/ˌsɪŋɡl ˈhændɪdli/",
+      "lang": "en",
+      "level": "B2",
+      "meaning_tr": "tek başına, yardım almadan",
+      "pos": "adverb",
+      "word": "single-handedly"
+    },
+    {
+      "collocations": [
+        "turn a blind eye to",
+        "refuse to turn a blind eye"
+      ],
+      "definition_en": "to pretend not to notice something wrong or illegal",
+      "example": "The manager decided to turn a blind eye to minor tardiness during winter storms.",
+      "example_tr": "Müdür, kış fırtınaları sırasında ufak gecikmelere göz yumma kararı aldı.",
+      "ipa": "/tɜːrn ə blaɪnd aɪ/",
+      "lang": "en",
+      "level": "B2",
+      "meaning_tr": "görmezden gelmek, göz yummak",
+      "pos": "phrase",
+      "word": "turn a blind eye"
+    },
+    {
+      "collocations": [
+        "reach an impasse",
+        "break the impasse"
+      ],
+      "definition_en": "a situation in which no progress can be made due to disagreement",
+      "example": "The trade negotiations reached an impasse after both nations refused to lower tariffs.",
+      "example_tr": "Ticaret müzakereleri, her iki ülke de gümrük vergilerini düşürmeyi reddedince bir çıkmaza girdi.",
+      "ipa": "/ˈæmpæs/",
       "lang": "en",
       "level": "C1",
-      "meaning_tr": "dalgalanma, değişkenlik, inip çıkma",
+      "meaning_tr": "çıkmaz, tıkanıklık",
       "pos": "noun",
-      "word": "fluctuation"
+      "word": "impasse"
     }
   ],
   "update_offset": 626511673,
