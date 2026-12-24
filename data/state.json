@@ -3570,7 +3570,7 @@
         "deep apprehension"
       ],
       "definition_en": "Worry or fear about what might happen in the future.",
-      "due": "2026-10-26",
+      "due": "2026-12-25",
       "example": "She felt a deep sense of apprehension before walking onto the stage to speak.",
       "example_tr": "Konuşma yapmak için sahneye çıkmadan önce derin bir endişe hissetti.",
       "first_seen": "2026-10-03T14:46:38.395159+03:00",
@@ -3578,11 +3578,11 @@
       "ipa": "/ˌæprɪˈhenʃən/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-24",
       "level": "C1",
       "meaning_tr": "endise, kaygı, korku",
       "pos": "noun",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "apprehension"
     },
@@ -3642,7 +3642,7 @@
         "keep/bear in mind"
       ],
       "definition_en": "To remember and consider a particular piece of information when making a decision.",
-      "due": "2026-10-26",
+      "due": "2026-12-25",
       "example": "When planning the outdoor event, you must bear in mind that it might rain.",
       "example_tr": "Açık hava etkinliğini planlarken, yağmur yağabileceğini aklınızda bulundurmalısınız.",
       "first_seen": "2026-10-03T14:46:38.395159+03:00",
@@ -3650,11 +3650,11 @@
       "ipa": "/beər ɪn maɪnd/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-24",
       "level": "B2",
       "meaning_tr": "aklında tutmak, hesaba katmak, unutmamak",
       "pos": "phrase",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "bear in mind"
     },
@@ -10161,7 +10161,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-24T17:01:12.074047+03:00",
+  "last_sent_at": "2026-12-24T23:41:46.117759+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
