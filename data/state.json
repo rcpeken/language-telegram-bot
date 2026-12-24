@@ -705,7 +705,7 @@
         "instill values"
       ],
       "definition_en": "to gradually impart a feeling or idea into a person's mind",
-      "due": "2026-10-26",
+      "due": "2026-12-25",
       "example": "Good parents try to instill strong moral values in their children from an early age.",
       "example_tr": "İyi ebeveynler, çocuklarına küçük yaştan itibaren güçlü ahlaki değerler aşılamaya çalışırlar.",
       "first_seen": "2026-10-25T23:56:22.313835+03:00",
@@ -713,11 +713,11 @@
       "ipa": "/ɪnˈstɪl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-24",
       "level": "C1",
       "meaning_tr": "aşılamak, empoze etmek, öğretmek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "instill"
     },
@@ -1449,7 +1449,7 @@
         "unearth truth"
       ],
       "definition_en": "to discover or find something that was hidden or lost",
-      "due": "2026-10-26",
+      "due": "2026-12-25",
       "example": "Journalists managed to unearth new evidence regarding the financial scandal last week.",
       "example_tr": "Gazeteciler geçen hafta finansal skandalla ilgili yeni kanıtlar ortaya çıkarmayı başardı.",
       "first_seen": "2026-10-25T14:41:38.195871+03:00",
@@ -1457,11 +1457,11 @@
       "ipa": "/ʌnˈɜːθ/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-24",
       "level": "B2",
       "meaning_tr": "ortaya çıkarmak, keşfetmek, kazıp çıkarmak",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "unearth"
     },
@@ -4137,6 +4137,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "stigma"
+    },
+    "6b8354f617": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "advent of technology",
+        "with the advent of"
+      ],
+      "definition_en": "the arrival or creation of an important new thing or event",
+      "due": "2026-12-25",
+      "example": "Life changed dramatically across the world with the advent of personal computers.",
+      "example_tr": "Kişisel bilgisayarların ortaya çıkışıyla birlikte dünyada yaşam çarpıcı biçimde değişti.",
+      "first_seen": "2026-12-24T17:01:12.074047+03:00",
+      "id": "6b8354f617",
+      "ipa": "/ˈædvent/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-24",
+      "level": "C1",
+      "meaning_tr": "geliş, ortaya çıkış",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "advent"
     },
     "6ba1e94709": {
       "answered_count": 0,
@@ -8307,6 +8331,30 @@
       "unknown_count": 0,
       "word": "leeway"
     },
+    "ced36752d2": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "reach an impasse",
+        "break the impasse"
+      ],
+      "definition_en": "a situation in which no progress can be made due to disagreement",
+      "due": "2026-12-25",
+      "example": "The trade negotiations reached an impasse after both nations refused to lower tariffs.",
+      "example_tr": "Ticaret müzakereleri, her iki ülke de gümrük vergilerini düşürmeyi reddedince bir çıkmaza girdi.",
+      "first_seen": "2026-12-24T17:01:12.074047+03:00",
+      "id": "ced36752d2",
+      "ipa": "/ˈæmpæs/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-24",
+      "level": "C1",
+      "meaning_tr": "çıkmaz, tıkanıklık",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "impasse"
+    },
     "cf5a24122a": {
       "answered_count": 0,
       "box": 1,
@@ -8475,6 +8523,30 @@
       "shown_count": 4,
       "unknown_count": 0,
       "word": "drastically"
+    },
+    "d3ebf04708": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "in the light of recent events",
+        "in the light of new evidence"
+      ],
+      "definition_en": "taking into consideration new information or recent circumstances",
+      "due": "2026-12-25",
+      "example": "The board revised their financial strategy in the light of recent market developments.",
+      "example_tr": "Yönetim kurulu, son piyasa gelişmeleri ışığında finansal stratejisini gözden geçirdi.",
+      "first_seen": "2026-12-24T17:01:12.074047+03:00",
+      "id": "d3ebf04708",
+      "ipa": "/ɪn ðə laɪt əv/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-24",
+      "level": "B2",
+      "meaning_tr": "ışığında, göz önüne alındığında",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "in the light of"
     },
     "d4a1cb751e": {
       "answered_count": 0,
@@ -10089,24 +10161,8 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-23T23:45:13.981207+03:00",
-  "pool": [
-    {
-      "collocations": [
-        "reach an impasse",
-        "break the impasse"
-      ],
-      "definition_en": "a situation in which no progress can be made due to disagreement",
-      "example": "The trade negotiations reached an impasse after both nations refused to lower tariffs.",
-      "example_tr": "Ticaret müzakereleri, her iki ülke de gümrük vergilerini düşürmeyi reddedince bir çıkmaza girdi.",
-      "ipa": "/ˈæmpæs/",
-      "lang": "en",
-      "level": "C1",
-      "meaning_tr": "çıkmaz, tıkanıklık",
-      "pos": "noun",
-      "word": "impasse"
-    }
-  ],
+  "last_sent_at": "2026-12-24T17:01:12.074047+03:00",
+  "pool": [],
   "update_offset": 626511673,
   "version": 1
 }
