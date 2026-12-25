@@ -3658,6 +3658,30 @@
       "unknown_count": 0,
       "word": "bear in mind"
     },
+    "61f63bc4c0": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "inhibit growth",
+        "inhibit development"
+      ],
+      "definition_en": "To prevent or slow down a process or activity.",
+      "due": "2026-12-26",
+      "example": "High tax rates can inhibit economic growth and discourage prospective foreign investors.",
+      "example_tr": "Yüksek vergi oranları ekonomik büyümeyi engelleyebilir ve potansiyel yabancı yatırımcıları caydırabilir.",
+      "first_seen": "2026-12-25T16:58:43.833104+03:00",
+      "id": "61f63bc4c0",
+      "ipa": "/ɪnˈhɪbɪt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-25",
+      "level": "C1",
+      "meaning_tr": "engellemek, kısıtlamak, dizginlemek",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "inhibit"
+    },
     "61f6e4f695": {
       "answered_count": 0,
       "box": 1,
@@ -4582,7 +4606,7 @@
         "announce in due course"
       ],
       "definition_en": "at the proper or expected time in the future",
-      "due": "2026-10-26",
+      "due": "2026-12-26",
       "example": "The detailed report about the new policy will be published in due course.",
       "example_tr": "Yeni politika hakkındaki detaylı rapor zamanı geldiğinde yayımlanacaktır.",
       "first_seen": "2026-10-25T19:30:27.173909+03:00",
@@ -4590,11 +4614,11 @@
       "ipa": "/ɪn djuː kɔːs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-25",
       "level": "C1",
       "meaning_tr": "zamanı gelince, vakti geldiğinde",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "in due course"
     },
@@ -5882,7 +5906,7 @@
         "fully cognizant"
       ],
       "definition_en": "Having knowledge or being fully aware of something.",
-      "due": "2026-10-26",
+      "due": "2026-12-26",
       "example": "Leaders must be cognizant of the potential risks before making major decisions.",
       "example_tr": "Liderler, büyük kararlar almadan önce olası risklerin bilincinde olmalıdır.",
       "first_seen": "2026-09-22T14:46:43.129810+03:00",
@@ -5890,11 +5914,11 @@
       "ipa": "/ˈkɒɡnɪzənt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-25",
       "level": "C1",
       "meaning_tr": "farkında, bilincinde",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "cognizant"
     },
@@ -7683,6 +7707,30 @@
       "unknown_count": 0,
       "word": "divergence"
     },
+    "bd0d5c65ba": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "sole breadwinner",
+        "primary breadwinner"
+      ],
+      "definition_en": "The member of a family who earns the money that supports the household.",
+      "due": "2026-12-26",
+      "example": "After his father retired, he became the primary breadwinner for his entire family.",
+      "example_tr": "Babası emekli olduktan sonra, tüm ailesinin geçimini sağlayan başlıca kişi oldu.",
+      "first_seen": "2026-12-25T16:58:43.833104+03:00",
+      "id": "bd0d5c65ba",
+      "ipa": "/ˈbredwɪnə(r)/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-25",
+      "level": "B2",
+      "meaning_tr": "evin geçimini sağlayan kişi",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "breadwinner"
+    },
     "bd11cad60c": {
       "answered_count": 0,
       "box": 1,
@@ -9076,6 +9124,30 @@
       "unknown_count": 0,
       "word": "consolidate"
     },
+    "e260b70517": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "iron out differences",
+        "iron out details"
+      ],
+      "definition_en": "To solve problems or settle remaining details through discussion.",
+      "due": "2026-12-26",
+      "example": "Both companies met yesterday to iron out final details of the merger agreement.",
+      "example_tr": "Her iki şirket de birleşme sözleşmesinin son detaylarını halletmek için dün buluştu.",
+      "first_seen": "2026-12-25T16:58:43.833104+03:00",
+      "id": "e260b70517",
+      "ipa": "/ˈaɪən aʊt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-25",
+      "level": "B2",
+      "meaning_tr": "halletmek, pürüzleri gidermek",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "iron out"
+    },
     "e298e5166c": {
       "answered_count": 0,
       "box": 1,
@@ -10161,8 +10233,24 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-24T23:41:46.117759+03:00",
-  "pool": [],
+  "last_sent_at": "2026-12-25T16:58:43.833104+03:00",
+  "pool": [
+    {
+      "collocations": [
+        "take at face value",
+        "accept at face value"
+      ],
+      "definition_en": "Accepting something as it first appears without questioning its true nature.",
+      "example": "You should not take political promises at face value without doing independent research.",
+      "example_tr": "Bağımsız araştırma yapmadan siyasi vaatleri göründüğü gibi kabul etmemelisiniz.",
+      "ipa": "/æt feɪs ˈvæljuː/",
+      "lang": "en",
+      "level": "C1",
+      "meaning_tr": "göründüğü gibi, olduğu gibi",
+      "pos": "phrase",
+      "word": "at face value"
+    }
+  ],
   "update_offset": 626511673,
   "version": 1
 }
