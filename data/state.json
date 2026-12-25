@@ -2716,6 +2716,30 @@
       "unknown_count": 0,
       "word": "surplus"
     },
+    "4c5dfbf847": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "backfire spectacularly",
+        "plan backfires"
+      ],
+      "definition_en": "to produce an unexpected and undesired result",
+      "due": "2026-12-26",
+      "example": "Their ambitious marketing strategy backfired and caused a severe drop in sales.",
+      "example_tr": "Hırslı pazarlama stratejileri ters tepti ve satışlarda ciddi bir düşüşe neden oldu.",
+      "first_seen": "2026-12-25T23:37:03.807226+03:00",
+      "id": "4c5dfbf847",
+      "ipa": "/ˌbækˈfaɪər/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-25",
+      "level": "B2",
+      "meaning_tr": "ters tepmek, olumsuz sonuç vermek",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "backfire"
+    },
     "4ca072aa63": {
       "answered_count": 0,
       "box": 1,
@@ -5979,7 +6003,7 @@
         "not merely but also"
       ],
       "definition_en": "Used to emphasize that something is only what you say and not better or more important.",
-      "due": "2026-10-26",
+      "due": "2026-12-26",
       "example": "I am merely pointing out that we do not have enough budget for this project.",
       "example_tr": "Sadece bu proje için yeterli bütçemiz olmadığını belirtiyorum.",
       "first_seen": "2026-10-03T14:46:38.395159+03:00",
@@ -5987,11 +6011,11 @@
       "ipa": "/ˈmɪəli/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-25",
       "level": "B2",
       "meaning_tr": "yalnızca, sadece",
       "pos": "adverb",
-      "shown_count": 2,
+      "shown_count": 3,
       "unknown_count": 0,
       "word": "merely"
     },
@@ -6502,6 +6526,30 @@
       "unknown_count": 0,
       "word": "capitalize on"
     },
+    "a14a2eb99f": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "take at face value",
+        "accept at face value"
+      ],
+      "definition_en": "Accepting something as it first appears without questioning its true nature.",
+      "due": "2026-12-26",
+      "example": "You should not take political promises at face value without doing independent research.",
+      "example_tr": "Bağımsız araştırma yapmadan siyasi vaatleri göründüğü gibi kabul etmemelisiniz.",
+      "first_seen": "2026-12-25T23:37:03.807226+03:00",
+      "id": "a14a2eb99f",
+      "ipa": "/æt feɪs ˈvæljuː/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-25",
+      "level": "C1",
+      "meaning_tr": "göründüğü gibi, olduğu gibi",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "at face value"
+    },
     "a1c84c5902": {
       "answered_count": 0,
       "box": 1,
@@ -6558,7 +6606,7 @@
         "flawless skin"
       ],
       "definition_en": "Without any mistakes, imperfections, or weaknesses.",
-      "due": "2026-10-26",
+      "due": "2026-12-26",
       "example": "The pianist gave a flawless performance that left the entire audience in silence.",
       "example_tr": "Piyanist, tüm izleyicileri sessizlik içinde bırakan kusursuz bir performans sergiledi.",
       "first_seen": "2026-09-22T14:46:43.129810+03:00",
@@ -6566,11 +6614,11 @@
       "ipa": "/ˈflɔːləs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-25",
       "level": "B2",
       "meaning_tr": "kusursuz, hatasız, mükemmel",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "flawless"
     },
@@ -7222,6 +7270,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "tenacious"
+    },
+    "b02b5f119d": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "envisage a future",
+        "hard to envisage"
+      ],
+      "definition_en": "to imagine or expect something as a future possibility",
+      "due": "2026-12-26",
+      "example": "The company envisages expanding its operations into international markets next year.",
+      "example_tr": "Şirket, gelecek yıl faaliyetlerini uluslararası pazarlara genişletmeyi öngörüyor.",
+      "first_seen": "2026-12-25T23:37:03.807226+03:00",
+      "id": "b02b5f119d",
+      "ipa": "/ɪnˈvɪzɪdʒ/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-25",
+      "level": "C1",
+      "meaning_tr": "öngörmek, zihninde canlandırmak",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "envisage"
     },
     "b1269ec056": {
       "answered_count": 0,
@@ -10233,22 +10305,37 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-25T16:58:43.833104+03:00",
+  "last_sent_at": "2026-12-25T23:37:03.807226+03:00",
   "pool": [
     {
       "collocations": [
-        "take at face value",
-        "accept at face value"
+        "offset the cost",
+        "offset emissions"
       ],
-      "definition_en": "Accepting something as it first appears without questioning its true nature.",
-      "example": "You should not take political promises at face value without doing independent research.",
-      "example_tr": "Bağımsız araştırma yapmadan siyasi vaatleri göründüğü gibi kabul etmemelisiniz.",
-      "ipa": "/æt feɪs ˈvæljuː/",
+      "definition_en": "to balance or cancel out the effect of something",
+      "example": "Higher fuel prices were offset by an increase in passenger numbers.",
+      "example_tr": "Yüksek yakıt fiyatları, yolcu sayısındaki artışla dengelendi.",
+      "ipa": "/ˈɔːfset/",
       "lang": "en",
       "level": "C1",
-      "meaning_tr": "göründüğü gibi, olduğu gibi",
+      "meaning_tr": "dengelemek, telafi etmek",
+      "pos": "verb",
+      "word": "offset"
+    },
+    {
+      "collocations": [
+        "with a view to doing",
+        "with a view to improving"
+      ],
+      "definition_en": "with the intention or hope of doing something",
+      "example": "He bought the property with a view to turning it into a hotel.",
+      "example_tr": "Mülkü bir otele dönüştürmek amacıyla satın aldı.",
+      "ipa": "/wɪð ə vjuː tuː/",
+      "lang": "en",
+      "level": "C1",
+      "meaning_tr": "amacıyla, maksadıyla",
       "pos": "phrase",
-      "word": "at face value"
+      "word": "with a view to"
     }
   ],
   "update_offset": 626511673,
