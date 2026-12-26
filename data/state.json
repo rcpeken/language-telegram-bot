@@ -6726,7 +6726,7 @@
         "improve infrastructure"
       ],
       "definition_en": "The basic systems and services that a country or organization uses.",
-      "due": "2026-10-26",
+      "due": "2026-12-27",
       "example": "The government plans to invest billions of dollars in upgrading the country's transport infrastructure.",
       "example_tr": "Hükümet, ülkenin ulaşım altyapısını modernize etmek için milyarlarca dolar yatırım yapmayı planlıyor.",
       "first_seen": "2026-09-18T14:24:05.575471+03:00",
@@ -6734,11 +6734,11 @@
       "ipa": "/ˈɪnfrəstrʌktʃə(r)/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-26",
       "level": "B2",
       "meaning_tr": "altyapı",
       "pos": "noun",
-      "shown_count": 4,
+      "shown_count": 5,
       "unknown_count": 0,
       "word": "infrastructure"
     },
@@ -7222,6 +7222,30 @@
       "shown_count": 2,
       "unknown_count": 0,
       "word": "turnout"
+    },
+    "ae9c0f6f99": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "with a view to doing",
+        "with a view to improving"
+      ],
+      "definition_en": "with the intention or hope of doing something",
+      "due": "2026-12-27",
+      "example": "He bought the property with a view to turning it into a hotel.",
+      "example_tr": "Mülkü bir otele dönüştürmek amacıyla satın aldı.",
+      "first_seen": "2026-12-26T16:21:57.059008+03:00",
+      "id": "ae9c0f6f99",
+      "ipa": "/wɪð ə vjuː tuː/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-26",
+      "level": "C1",
+      "meaning_tr": "amacıyla, maksadıyla",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "with a view to"
     },
     "aefbe1fd79": {
       "answered_count": 0,
@@ -8435,7 +8459,7 @@
         "allow leeway"
       ],
       "definition_en": "freedom to act or change plans within certain limits",
-      "due": "2026-10-26",
+      "due": "2026-12-27",
       "example": "The manager gave the team some leeway to choose their own working hours.",
       "example_tr": "Yönetici, ekibe kendi çalışma saatlerini seçmeleri için biraz hareket alanı tanıdı.",
       "first_seen": "2026-10-25T14:41:38.195871+03:00",
@@ -8443,11 +8467,11 @@
       "ipa": "/ˈliːweɪ/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-26",
       "level": "C1",
       "meaning_tr": "hareket alanı, esneklik, özgürlük",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "leeway"
     },
@@ -8907,6 +8931,30 @@
       "shown_count": 4,
       "unknown_count": 0,
       "word": "detrimental"
+    },
+    "dbb07a7c4c": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "offset the cost",
+        "offset emissions"
+      ],
+      "definition_en": "to balance or cancel out the effect of something",
+      "due": "2026-12-27",
+      "example": "Higher fuel prices were offset by an increase in passenger numbers.",
+      "example_tr": "Yüksek yakıt fiyatları, yolcu sayısındaki artışla dengelendi.",
+      "first_seen": "2026-12-26T16:21:57.059008+03:00",
+      "id": "dbb07a7c4c",
+      "ipa": "/ˈɔːfset/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-26",
+      "level": "C1",
+      "meaning_tr": "dengelemek, telafi etmek",
+      "pos": "verb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "offset"
     },
     "dbcb6179a2": {
       "answered_count": 0,
@@ -9653,6 +9701,30 @@
       "unknown_count": 0,
       "word": "negligible"
     },
+    "ebe6c8335e": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "intrinsically linked",
+        "intrinsically valuable"
+      ],
+      "definition_en": "in a way that belongs naturally to something",
+      "due": "2026-12-27",
+      "example": "Teaching young children is an intrinsically rewarding profession despite all the difficulties involved.",
+      "example_tr": "Küçük çocuklara öğretmenlik yapmak, içerdiği tüm zorluklara rağmen doğası gereği tatmin edici bir meslektir.",
+      "first_seen": "2026-12-26T16:21:57.059008+03:00",
+      "id": "ebe6c8335e",
+      "ipa": "/ɪnˈtrɪn.zɪ.kəl.i/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-26",
+      "level": "C1",
+      "meaning_tr": "aslında, özünde, doğası gereği",
+      "pos": "adverb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "intrinsically"
+    },
     "ec0d180d93": {
       "answered_count": 0,
       "box": 1,
@@ -10305,37 +10377,22 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-25T23:37:03.807226+03:00",
+  "last_sent_at": "2026-12-26T16:21:57.059008+03:00",
   "pool": [
     {
       "collocations": [
-        "offset the cost",
-        "offset emissions"
+        "encroach upon",
+        "encroach on rights"
       ],
-      "definition_en": "to balance or cancel out the effect of something",
-      "example": "Higher fuel prices were offset by an increase in passenger numbers.",
-      "example_tr": "Yüksek yakıt fiyatları, yolcu sayısındaki artışla dengelendi.",
-      "ipa": "/ˈɔːfset/",
+      "definition_en": "to gradually take away someone's rights, time, or personal space",
+      "example": "Urban expansion continues to encroach on the natural habitat of wild animals.",
+      "example_tr": "Kentsel genişleme, vahşi hayvanların doğal yaşam alanlarına müdahale etmeye devam ediyor.",
+      "ipa": "/ɪnˈkrəʊtʃ/",
       "lang": "en",
       "level": "C1",
-      "meaning_tr": "dengelemek, telafi etmek",
+      "meaning_tr": "müdahale etmek, ihlal etmek, tecavüz etmek",
       "pos": "verb",
-      "word": "offset"
-    },
-    {
-      "collocations": [
-        "with a view to doing",
-        "with a view to improving"
-      ],
-      "definition_en": "with the intention or hope of doing something",
-      "example": "He bought the property with a view to turning it into a hotel.",
-      "example_tr": "Mülkü bir otele dönüştürmek amacıyla satın aldı.",
-      "ipa": "/wɪð ə vjuː tuː/",
-      "lang": "en",
-      "level": "C1",
-      "meaning_tr": "amacıyla, maksadıyla",
-      "pos": "phrase",
-      "word": "with a view to"
+      "word": "encroach"
     }
   ],
   "update_offset": 626511673,
