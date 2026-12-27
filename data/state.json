@@ -201,7 +201,7 @@
         "unanimous support"
       ],
       "definition_en": "Agreed upon by everyone involved; in complete agreement.",
-      "due": "2026-10-27",
+      "due": "2026-12-28",
       "example": "The board of directors reached a unanimous decision to appoint her as the CEO.",
       "example_tr": "Yönetim kurulu, onu CEO olarak atamak için oybirliğiyle bir karara vardı.",
       "first_seen": "2026-09-23T14:45:58.827362+03:00",
@@ -209,11 +209,11 @@
       "ipa": "/juːˈnæn.ɪ.məs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-27",
       "level": "C1",
       "meaning_tr": "oybirliğiyle alınan, müttefik",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "unanimous"
     },
@@ -993,7 +993,7 @@
         "unobtrusive presence"
       ],
       "definition_en": "not attracting unnecessary attention or causing disruption",
-      "due": "2026-10-27",
+      "due": "2026-12-28",
       "example": "The security personnel maintained an unobtrusive presence during the high-profile celebrity conference.",
       "example_tr": "Güvenlik personeli, üst düzey ünlü konferansı sırasında göze batmayan bir mevcudiyet sürdürdü.",
       "first_seen": "2026-10-26T16:13:54.075488+03:00",
@@ -1001,11 +1001,11 @@
       "ipa": "/ˌʌnəbˈtruːsɪv/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-27",
       "level": "C1",
       "meaning_tr": "göze batmayan, mütevazı, dikkat çekmeyen",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "unobtrusive"
     },
@@ -10425,7 +10425,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-27T16:31:47.282871+03:00",
+  "last_sent_at": "2026-12-27T22:51:14.009273+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
