@@ -104,7 +104,7 @@
         "predominantly rural"
       ],
       "definition_en": "Mostly or mainly; for the most part.",
-      "due": "2026-10-27",
+      "due": "2026-12-28",
       "example": "The audience at the concert consisted predominantly of young college students.",
       "example_tr": "Konserdeki seyirciler ağırlıklı olarak genç üniversite öğrencilerinden oluşuyordu.",
       "first_seen": "2026-09-23T20:10:07.316180+03:00",
@@ -112,11 +112,11 @@
       "ipa": "/prɪˈdɒm.ɪ.nənt.li/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-27",
       "level": "B2",
       "meaning_tr": "çoğunlukla, ağırlıklı olarak",
       "pos": "adverb",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "predominantly"
     },
@@ -9999,7 +9999,7 @@
         "conspicuous success"
       ],
       "definition_en": "easily seen or attracting attention very clearly",
-      "due": "2026-10-26",
+      "due": "2026-12-28",
       "example": "His sudden absence at the annual board meeting was conspicuous to everyone present.",
       "example_tr": "Yıllık yönetim kurulu toplantısındaki ani yokluğu oradaki herkes için göze çarpıcıydı.",
       "first_seen": "2026-10-25T23:56:22.313835+03:00",
@@ -10007,11 +10007,11 @@
       "ipa": "/kənˈspɪkjuəs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-25",
+      "last_shown_at": "2026-12-27",
       "level": "C1",
       "meaning_tr": "göze çarpan, belirgin, dikkat çekici",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "conspicuous"
     },
@@ -10425,7 +10425,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-26T22:27:23.005410+03:00",
+  "last_sent_at": "2026-12-27T16:31:47.282871+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
