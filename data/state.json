@@ -481,6 +481,30 @@
       "unknown_count": 0,
       "word": "on behalf of"
     },
+    "11fc3c2625": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "keep costs in check",
+        "keep emotions in check"
+      ],
+      "definition_en": "to control someone or something and prevent them from causing trouble",
+      "due": "2026-12-29",
+      "example": "Central banks raise interest rates to keep inflation in check during high growth.",
+      "example_tr": "Merkez bankaları yüksek büyüme dönemlerinde enflasyonu kontrol altında tutmak için faiz oranlarını artırır.",
+      "first_seen": "2026-12-28T19:53:32.413596+03:00",
+      "id": "11fc3c2625",
+      "ipa": "/kiːp ɪn tʃek/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-28",
+      "level": "B2",
+      "meaning_tr": "kontrol altında tutmak, dizginlemek",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "keep in check"
+    },
     "12d6f8b8b4": {
       "answered_count": 0,
       "box": 1,
@@ -2508,7 +2532,7 @@
         "form the backbone"
       ],
       "definition_en": "the main support or most crucial part of something",
-      "due": "2026-10-27",
+      "due": "2026-12-29",
       "example": "Small businesses form the backbone of the national economy in many developing countries.",
       "example_tr": "Küçük işletmeler, birçok gelişmekte olan ülkede ulusal ekonominin omurgasını oluşturur.",
       "first_seen": "2026-10-26T16:13:54.075488+03:00",
@@ -2516,11 +2540,11 @@
       "ipa": "/ˈbækbəʊn/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-28",
       "level": "B2",
       "meaning_tr": "omurga, temel direği, güç kaynağı",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "backbone"
     },
@@ -2628,7 +2652,7 @@
         "redundant employees"
       ],
       "definition_en": "No longer needed or useful, or having lost employment because of lack of work.",
-      "due": "2026-10-27",
+      "due": "2026-12-29",
       "example": "The new software system made several manual data entry tasks completely redundant.",
       "example_tr": "Yeni yazılım sistemi, birkaç manuel veri girişi görevini tamamen gereksiz hale getirdi.",
       "first_seen": "2026-09-23T20:10:07.316180+03:00",
@@ -2636,11 +2660,11 @@
       "ipa": "/rɪˈdʌn.dənt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-28",
       "level": "C1",
       "meaning_tr": "gereksiz, işten çıkarılmış",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "redundant"
     },
@@ -10425,7 +10449,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-27T22:51:14.009273+03:00",
+  "last_sent_at": "2026-12-28T19:53:32.413596+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
