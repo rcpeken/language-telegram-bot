@@ -3254,7 +3254,7 @@
         "empirical study"
       ],
       "definition_en": "Based on what is experienced or seen rather than on theory or pure logic.",
-      "due": "2026-10-28",
+      "due": "2026-12-31",
       "example": "We need empirical evidence to prove that this new medical treatment actually works.",
       "example_tr": "Bu yeni tıbbi tedavinin gerçekten işe yaradığını kanıtlamak için deneysel kanıtlara ihtiyacımız var.",
       "first_seen": "2026-09-23T00:24:19.826323+03:00",
@@ -3262,11 +3262,11 @@
       "ipa": "/ɪmˈpɪr.ɪ.kəl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-27",
+      "last_shown_at": "2026-12-30",
       "level": "C1",
       "meaning_tr": "deneysel, gözleme dayalı",
       "pos": "adjective",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "empirical"
     },
@@ -9661,7 +9661,7 @@
         "detract from success"
       ],
       "definition_en": "to diminish the worth or value of something good",
-      "due": "2026-10-27",
+      "due": "2026-12-31",
       "example": "Minor technical errors did not detract from the overall success of the live performance.",
       "example_tr": "Küçük teknik hatalar, canlı performansın genel başarısına gölge düşürmedi.",
       "first_seen": "2026-10-26T23:34:09.996068+03:00",
@@ -9669,11 +9669,11 @@
       "ipa": "/dɪˈtrækt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-30",
       "level": "C1",
       "meaning_tr": "değerini düşürmek, gölge düşürmek, azaltmak",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "detract"
     },
@@ -10449,7 +10449,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-29T18:10:17.058484+03:00",
+  "last_sent_at": "2026-12-30T00:51:29.494086+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
