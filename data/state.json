@@ -6846,7 +6846,7 @@
         "used in conjunction with"
       ],
       "definition_en": "together with or acting in combination with something else",
-      "due": "2026-10-27",
+      "due": "2026-12-30",
       "example": "The local charity works in conjunction with international agencies to deliver emergency relief.",
       "example_tr": "Yerel hayır kurumu, acil yardım ulaştırmak için uluslararası ajanslarla birlikte çalışıyor.",
       "first_seen": "2026-10-26T23:34:09.996068+03:00",
@@ -6854,11 +6854,11 @@
       "ipa": "/ɪn kənˈdʒʌŋkʃn wɪð/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-29",
       "level": "C1",
       "meaning_tr": "ile birlikte, ile ortaklaşa",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "in conjunction with"
     },
@@ -7255,7 +7255,7 @@
         "compile data"
       ],
       "definition_en": "To collect information from different places and arrange it in a book or list.",
-      "due": "2026-10-27",
+      "due": "2026-12-30",
       "example": "The research assistant spent three weeks compiling the necessary data for the report.",
       "example_tr": "Araştırma görevlisi, rapor için gerekli verileri derlemek amacıyla üç hafta harcadı.",
       "first_seen": "2026-09-18T19:30:08.439611+03:00",
@@ -7263,11 +7263,11 @@
       "ipa": "/kəmˈpaɪl/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-29",
       "level": "B2",
       "meaning_tr": "derlemek, bir araya getirmek",
       "pos": "verb",
-      "shown_count": 4,
+      "shown_count": 5,
       "unknown_count": 0,
       "word": "compile"
     },
@@ -10449,7 +10449,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-29T04:58:34.274119+03:00",
+  "last_sent_at": "2026-12-29T18:10:17.058484+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
