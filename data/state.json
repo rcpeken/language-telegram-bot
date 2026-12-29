@@ -3374,7 +3374,7 @@
         "economic fallout"
       ],
       "definition_en": "the adverse side effects or negative results of a situation",
-      "due": "2026-10-27",
+      "due": "2026-12-30",
       "example": "The political fallout from the scandal forced several senior ministers to resign immediately.",
       "example_tr": "Skandalın siyasi olumsuz etkileri, birkaç kıdemli bakanı derhal istifa etmeye zorladı.",
       "first_seen": "2026-10-26T23:34:09.996068+03:00",
@@ -3382,11 +3382,11 @@
       "ipa": "/ˈfɔːlaʊt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-29",
       "level": "C1",
       "meaning_tr": "olumsuz etkiler, kötü sonuçlar, serpinti",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "fallout"
     },
@@ -5809,7 +5809,7 @@
         "must take precedence"
       ],
       "definition_en": "to be more important than something else and dealt with first",
-      "due": "2026-10-27",
+      "due": "2026-12-30",
       "example": "Safety considerations must always take precedence over speed when completing construction projects.",
       "example_tr": "İnşaat projeleri tamamlanırken güvenlik hususları her zaman hızdan önce gelmelidir.",
       "first_seen": "2026-10-26T16:13:54.075488+03:00",
@@ -5817,11 +5817,11 @@
       "ipa": "/teɪk ˈpresɪdəns/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-26",
+      "last_shown_at": "2026-12-29",
       "level": "C1",
       "meaning_tr": "öncelik taşımak, önce gelmek",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "take precedence"
     },
@@ -10449,7 +10449,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-28T19:53:32.413596+03:00",
+  "last_sent_at": "2026-12-29T04:58:34.274119+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
