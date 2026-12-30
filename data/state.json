@@ -3124,6 +3124,30 @@
       "unknown_count": 0,
       "word": "propensity"
     },
+    "51f5bebb3e": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "arranged haphazardly",
+        "thrown haphazardly"
+      ],
+      "definition_en": "in a manner lacking any obvious organization, plan, or order",
+      "due": "2027-01-01",
+      "example": "Documents were thrown haphazardly onto the desk, making it hard to find anything.",
+      "example_tr": "Belgeler masanın üzerine gelişigüzel atılmıştı, bu da bir şey bulmayı zorlaştırıyordu.",
+      "first_seen": "2026-12-31T02:26:38.835993+03:00",
+      "id": "51f5bebb3e",
+      "ipa": "/hæpˈhæz.əd.li/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-31",
+      "level": "C1",
+      "meaning_tr": "gelişigüzel, rastgele, düzensizce",
+      "pos": "adverb",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "haphazardly"
+    },
     "52ce49305c": {
       "answered_count": 0,
       "box": 1,
@@ -5040,7 +5064,7 @@
         "accumulate debts"
       ],
       "definition_en": "To collect or increase something gradually over a period of time.",
-      "due": "2026-10-28",
+      "due": "2027-01-01",
       "example": "Dust and old papers began to accumulate in the abandoned office over the years.",
       "example_tr": "Yıllar geçtikçe terk edilmiş ofiste toz ve eski kağıtlar birikmeye başladı.",
       "first_seen": "2026-09-23T14:45:58.827362+03:00",
@@ -5048,11 +5072,11 @@
       "ipa": "/əˈkjuː.mjə.leɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-27",
+      "last_shown_at": "2026-12-31",
       "level": "B2",
       "meaning_tr": "biriktirmek, yığılmak",
       "pos": "verb",
-      "shown_count": 3,
+      "shown_count": 4,
       "unknown_count": 0,
       "word": "accumulate"
     },
@@ -5440,6 +5464,30 @@
       "shown_count": 1,
       "unknown_count": 0,
       "word": "induce"
+    },
+    "883cb140fb": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "put in jeopardy",
+        "remain in jeopardy"
+      ],
+      "definition_en": "in danger of being damaged, destroyed, or lost",
+      "due": "2027-01-01",
+      "example": "Thousands of local jobs were put in jeopardy when the factory closed down.",
+      "example_tr": "Fabrika kapandığında binlerce yerel iş tehlikeye girdi.",
+      "first_seen": "2026-12-31T02:26:38.835993+03:00",
+      "id": "883cb140fb",
+      "ipa": "/ɪn ˈdʒep.ə.di/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-31",
+      "level": "B2",
+      "meaning_tr": "tehlikede, riske girmiş",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "in jeopardy"
     },
     "884da07cc2": {
       "answered_count": 0,
@@ -7038,7 +7086,7 @@
         "obvious drawback"
       ],
       "definition_en": "a disadvantage or a negative aspect of a situation",
-      "due": "2026-10-28",
+      "due": "2027-01-01",
       "example": "The main drawback of living in a big city is the high cost of rent.",
       "example_tr": "Büyük bir şehirde yaşamanın temel dezavantajı yüksek kira masrafıdır.",
       "first_seen": "2026-10-27T21:59:57.203229+03:00",
@@ -7046,11 +7094,11 @@
       "ipa": "/ˈdrɔː.bæk/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-27",
+      "last_shown_at": "2026-12-31",
       "level": "B2",
       "meaning_tr": "dezavantaj, sakınca, olumsuz taraf",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "drawback"
     },
@@ -10449,7 +10497,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-30T17:29:21.888330+03:00",
+  "last_sent_at": "2026-12-31T02:26:38.835993+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
