@@ -529,6 +529,30 @@
       "unknown_count": 0,
       "word": "at loggerheads"
     },
+    "134b4b2382": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "economic standpoint",
+        "from a practical standpoint"
+      ],
+      "definition_en": "a set of beliefs or ideas from which someone judges things",
+      "due": "2027-01-01",
+      "example": "From an economic standpoint, investing in renewable energy is a sensible choice.",
+      "example_tr": "Ekonomik bir bakış açısından bakıldığında, yenilenebilir enerjiye yatırım yapmak mantıklı bir seçimdir.",
+      "first_seen": "2026-12-31T17:41:11.349669+03:00",
+      "id": "134b4b2382",
+      "ipa": "/ˈstændpɔɪnt/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2026-12-31",
+      "level": "B2",
+      "meaning_tr": "bakış açısı, açı",
+      "pos": "noun",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "standpoint"
+    },
     "14aeea5092": {
       "answered_count": 0,
       "box": 1,
@@ -7399,7 +7423,7 @@
         "tenacious defender"
       ],
       "definition_en": "holding tightly onto something or keeping a belief firm",
-      "due": "2026-10-28",
+      "due": "2027-01-01",
       "example": "The tenacious young researcher spent years working to solve the complex genetic mystery.",
       "example_tr": "Azimli genç araştırmacı, bu karmaşık genetik gizemi çözmek için yıllarca çalıştı.",
       "first_seen": "2026-10-27T21:59:57.203229+03:00",
@@ -7407,11 +7431,11 @@
       "ipa": "/təˈneɪ.ʃəs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-27",
+      "last_shown_at": "2026-12-31",
       "level": "C1",
       "meaning_tr": "azimli, kararlı, inatçı",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "tenacious"
     },
@@ -7809,7 +7833,7 @@
         "strongly advocate"
       ],
       "definition_en": "To publicly support or suggest an idea, development, or way of doing something.",
-      "due": "2026-10-28",
+      "due": "2027-01-01",
       "example": "Many environmental groups advocate using public transport to reduce carbon emissions in cities.",
       "example_tr": "Birçok çevre grubu, şehirlerdeki karbon emisyonlarını azaltmak için toplu taşıma araçlarının kullanılmasını savunuyor.",
       "first_seen": "2026-09-16T10:12:29.899891+03:00",
@@ -7819,11 +7843,11 @@
       "lang": "en",
       "last_answer": "unknown",
       "last_answered_at": "2026-09-16",
-      "last_shown_at": "2026-10-27",
+      "last_shown_at": "2026-12-31",
       "level": "C1",
       "meaning_tr": "savunmak, desteklemek",
       "pos": "verb",
-      "shown_count": 5,
+      "shown_count": 6,
       "unknown_count": 2,
       "word": "advocate"
     },
@@ -10497,7 +10521,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-31T02:26:38.835993+03:00",
+  "last_sent_at": "2026-12-31T17:41:11.349669+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
