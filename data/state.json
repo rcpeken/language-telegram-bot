@@ -369,7 +369,7 @@
         "precarious situation"
       ],
       "definition_en": "in a dangerous state because of not being safe or firmly fixed",
-      "due": "2026-10-29",
+      "due": "2027-01-02",
       "example": "The company remained in a precarious financial position after losing its biggest corporate client.",
       "example_tr": "Şirket, en büyük kurumsal müşterisini kaybettikten sonra güvencesiz bir finansal durumda kaldı.",
       "first_seen": "2026-10-28T16:06:51.537327+03:00",
@@ -377,11 +377,11 @@
       "ipa": "/prɪˈkeə.ri.əs/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-28",
+      "last_shown_at": "2027-01-01",
       "level": "C1",
       "meaning_tr": "güvencesiz, tehlikeli, istikrarsız",
       "pos": "adjective",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "precarious"
     },
@@ -2892,7 +2892,7 @@
         "augment resources"
       ],
       "definition_en": "to increase the size, amount, or value of something",
-      "due": "2026-10-29",
+      "due": "2027-01-02",
       "example": "Many students take online evening courses to augment their knowledge and skills.",
       "example_tr": "Birçok öğrenci, bilgi ve becerilerini artırmak için akşamları çevrim içi dersler alıyor.",
       "first_seen": "2026-10-28T23:20:23.654090+03:00",
@@ -2900,11 +2900,11 @@
       "ipa": "/ɔːɡˈment/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-28",
+      "last_shown_at": "2027-01-01",
       "level": "C1",
       "meaning_tr": "artırmak, çoğaltmak, genişletmek",
       "pos": "verb",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "augment"
     },
@@ -10521,7 +10521,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2026-12-31T17:41:11.349669+03:00",
+  "last_sent_at": "2027-01-01T00:26:11.321254+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
