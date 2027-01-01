@@ -3616,7 +3616,7 @@
         "due to an oversight"
       ],
       "definition_en": "a mistake made because of a failure to notice something",
-      "due": "2026-10-29",
+      "due": "2027-01-02",
       "example": "The financial error occurred due to an administrative oversight during the final reporting process.",
       "example_tr": "Finansal hata, son raporlama sürecindeki idari bir gözden kaçırma nedeniyle meydana geldi.",
       "first_seen": "2026-10-28T02:14:58.606500+03:00",
@@ -3624,11 +3624,11 @@
       "ipa": "/ˈəʊ.və.saɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-28",
+      "last_shown_at": "2027-01-01",
       "level": "C1",
       "meaning_tr": "gözden kaçırma, denetim, gözetim",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "oversight"
     },
@@ -4122,7 +4122,7 @@
         "start in earnest"
       ],
       "definition_en": "more seriously or with greater energy and determination than before",
-      "due": "2026-10-29",
+      "due": "2027-01-02",
       "example": "Work on the construction project will begin in earnest early next spring.",
       "example_tr": "İnşaat projesindeki çalışmalar önümüzdeki ilkbaharın başında tüm hızıyla başlayacak.",
       "first_seen": "2026-10-28T23:20:23.654090+03:00",
@@ -4130,11 +4130,11 @@
       "ipa": "/ɪn ˈɜː.nɪst/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-28",
+      "last_shown_at": "2027-01-01",
       "level": "C1",
       "meaning_tr": "ciddiyetle, gerçekten, tüm hızıyla",
       "pos": "phrase",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "in earnest"
     },
@@ -10521,7 +10521,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2027-01-01T00:26:11.321254+03:00",
+  "last_sent_at": "2027-01-01T18:05:38.687735+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
