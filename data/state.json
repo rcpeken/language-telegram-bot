@@ -7038,7 +7038,7 @@
         "prerequisite for"
       ],
       "definition_en": "something that must exist or happen before something else can occur",
-      "due": "2026-10-29",
+      "due": "2027-01-03",
       "example": "A bachelor's degree is an essential prerequisite for entering this advanced master's program.",
       "example_tr": "Lisans derecesi, bu ileri düzey yüksek lisans programına girmek için temel bir ön koşuldur.",
       "first_seen": "2026-10-28T23:20:23.654090+03:00",
@@ -7046,11 +7046,11 @@
       "ipa": "/priːˈrek.wɪ.zɪt/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-28",
+      "last_shown_at": "2027-01-02",
       "level": "C1",
       "meaning_tr": "ön koşul, gereksinim, şart",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "prerequisite"
     },
@@ -7158,7 +7158,7 @@
         "political repercussions"
       ],
       "definition_en": "an unintended and usually unwelcome consequence of an event",
-      "due": "2026-10-29",
+      "due": "2027-01-03",
       "example": "The new trade policy will have serious economic repercussions for small local businesses.",
       "example_tr": "Yeni ticaret politikasının küçük yerel işletmeler üzerinde ciddi ekonomik sonuçları olacaktır.",
       "first_seen": "2026-10-28T02:14:58.606500+03:00",
@@ -7166,11 +7166,11 @@
       "ipa": "/ˌriː.pəˈkʌʃ.ən/",
       "known_count": 0,
       "lang": "en",
-      "last_shown_at": "2026-10-28",
+      "last_shown_at": "2027-01-02",
       "level": "C1",
       "meaning_tr": "kötü sonuç, etki, yankı",
       "pos": "noun",
-      "shown_count": 1,
+      "shown_count": 2,
       "unknown_count": 0,
       "word": "repercussion"
     },
@@ -7607,6 +7607,30 @@
       "shown_count": 2,
       "unknown_count": 0,
       "word": "appease"
+    },
+    "b4e248391d": {
+      "answered_count": 0,
+      "box": 1,
+      "collocations": [
+        "reputation at stake",
+        "much at stake"
+      ],
+      "definition_en": "at risk of being lost or harmed",
+      "due": "2027-01-03",
+      "example": "Thousands of jobs are at stake if the proposed government policy fails.",
+      "example_tr": "Önerilen hükümet politikası başarısız olursa binlerce iş tehlikede demektir.",
+      "first_seen": "2027-01-02T16:51:54.589743+03:00",
+      "id": "b4e248391d",
+      "ipa": "/æt steɪk/",
+      "known_count": 0,
+      "lang": "en",
+      "last_shown_at": "2027-01-02",
+      "level": "B2",
+      "meaning_tr": "tehlikede, söz konusu",
+      "pos": "phrase",
+      "shown_count": 1,
+      "unknown_count": 0,
+      "word": "at stake"
     },
     "b7a7d14eed": {
       "answered_count": 0,
@@ -10593,7 +10617,7 @@
       "word": "conversely"
     }
   },
-  "last_sent_at": "2027-01-02T00:42:49.637868+03:00",
+  "last_sent_at": "2027-01-02T16:51:54.589743+03:00",
   "pool": [],
   "update_offset": 626511673,
   "version": 1
